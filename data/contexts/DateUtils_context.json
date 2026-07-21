@@ -1,0 +1,33 @@
+{
+  "class": "org.apache.commons.lang3.time.DateUtils",
+  "methods": [
+    {
+      "method": "isSameDay(Date date1, Date date2)",
+      "exception_type": "IllegalArgumentException",
+      "line": 156,
+      "guard_condition": "date1 == null || date2 == null",
+      "throw_statement": "throw new IllegalArgumentException(\"The date must not be null\");",
+      "stack_trace": "DateUtils.isSameDay() -> checks null dates -> throws IllegalArgumentException",
+      "non_ebt_example": "DateUtils.isSameDay(new Date(), new Date()) returns true"
+    },
+    {
+      "method": "parseDate(String str, String... parsePatterns)",
+      "exception_type": "ParseException",
+      "line": 390,
+      "guard_condition": "no pattern matches",
+      "throw_statement": "throw new ParseException(\"Unable to parse the date: \" + str, -1);",
+      "stack_trace": "DateUtils.parseDate() -> tries patterns -> throws ParseException",
+      "non_ebt_example": "DateUtils.parseDate(\"2024-01-01\", \"yyyy-MM-dd\") returns Date"
+    },
+    {
+      "method": "addYears(Date date, int amount)",
+      "exception_type": "IllegalArgumentException",
+      "line": 701,
+      "guard_condition": "date == null",
+      "throw_statement": "throw new IllegalArgumentException(\"The date must not be null\");",
+      "stack_trace": "DateUtils.addYears() -> checks date null -> throws IllegalArgumentException",
+      "non_ebt_example": "DateUtils.addYears(new Date(), 1) returns Date + 1 year"
+    }
+  ]
+}
+

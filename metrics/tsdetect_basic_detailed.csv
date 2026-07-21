@@ -1,0 +1,18 @@
+file,smell,total_smells,details
+AbbreviateTest.java,None,0,
+ContainsTest.java,AssertionRoulette: 8,8,AssertionRoulette: 3 asserts in method testContainsWithSingleElementRange; AssertionRoulette: 5 asserts in method testContainsWithCustomComparator
+RangeTest.java,AssertionRoulette: 12,12,AssertionRoulette: 5 asserts in method testRangeWithComparator; AssertionRoulette: 2 asserts in method testRangeWithComparatorAndEqualElements; AssertionRoulette: 5 asserts in method testRangeWithCustomComparator
+GetinstanceTest.java,None,0,
+SetlengthTest.java,AssertionRoulette: 11,11,AssertionRoulette: 2 asserts in method testSetLengthToSmallerValue; AssertionRoulette: 3 asserts in method testSetLengthToLargerValue; AssertionRoulette: 2 asserts in method testSetLengthToSameValue; AssertionRoulette: 2 asserts in method testSetLengthToZero; AssertionRoulette: 2 asserts in method testSetLengthOnEmptyBuilder
+MinTest.java,None,0,
+FractionTest.java,AssertionRoulette: 14,14,AssertionRoulette: 2 asserts in method testFractionCreation; AssertionRoulette: 2 asserts in method testFractionWithNegativeNumerator; AssertionRoulette: 2 asserts in method testFractionWithNegativeDenominator; AssertionRoulette: 2 asserts in method testFractionWithBothNegative; AssertionRoulette: 2 asserts in method testFractionWithZeroNumerator; AssertionRoulette: 2 asserts in method testFractionReduction; AssertionRoulette: 2 asserts in method testFractionWithOne
+GetclassTest.java,None,0,
+IdentitytostringTest.java,None,0,
+CharatTest.java,AssertionRoulette: 10,10,AssertionRoulette: 5 asserts in method testCharAtValidIndex; AssertionRoulette: 3 asserts in method testCharAtAfterAppend; AssertionRoulette: 2 asserts in method testCharAtAfterDelete
+Const_byteTest.java,AssertionRoulette: 7,7,AssertionRoulette: 7 asserts in method testConstByte
+ParsedateTest.java,None,0,
+NotnullTest.java,None,0,
+IssamedayTest.java,EagerTest: 1,1,EagerTest: 16 lines in method testIsSameDaySameDayDifferentTime
+IstrueTest.java,AssertionRoulette: 8,8,AssertionRoulette: 2 asserts in method testIsTrueWithFalseExpression; AssertionRoulette: 2 asserts in method testIsTrueWithFalseExpressionAndNoArgs; AssertionRoulette: 2 asserts in method testIsTrueWithFalseExpressionAndMultipleArgs; AssertionRoulette: 2 asserts in method testIsTrueWithNullValues
+CreatenumberTest.java,AssertionRoulette: 12,12,AssertionRoulette: 2 asserts in method testCreateNumberInteger; AssertionRoulette: 2 asserts in method testCreateNumberLong; AssertionRoulette: 2 asserts in method testCreateNumberFloat; AssertionRoulette: 2 asserts in method testCreateNumberDouble; AssertionRoulette: 2 asserts in method testCreateNumberBigDecimal; AssertionRoulette: 2 asserts in method testCreateNumberBigInteger
+InvertTest.java,None,0,

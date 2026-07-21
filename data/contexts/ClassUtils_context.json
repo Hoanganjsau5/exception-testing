@@ -1,0 +1,32 @@
+{
+  "class": "org.apache.commons.lang3.ClassUtils",
+  "methods": [
+    {
+      "method": "getClass(ClassLoader classLoader, String className, boolean initialize)",
+      "exception_type": "ClassNotFoundException, NullPointerException",
+      "line": 810,
+      "guard_condition": "className == null",
+      "throw_statement": "throws ClassNotFoundException; throw new NullPointerException(\"className must not be null.\");",
+      "stack_trace": "ClassUtils.getClass() -> checks className null -> NPE; loads class -> ClassNotFoundException",
+      "non_ebt_example": "ClassUtils.getClass(Thread.currentThread().getContextClassLoader(), \"java.lang.String\", false) returns Class<String>"
+    },
+    {
+      "method": "getClass(String className)",
+      "exception_type": "ClassNotFoundException",
+      "line": 868,
+      "guard_condition": "class not found",
+      "throw_statement": "throws ClassNotFoundException",
+      "stack_trace": "ClassUtils.getClass() -> loads class -> throws ClassNotFoundException",
+      "non_ebt_example": "ClassUtils.getClass(\"java.lang.String\") returns Class<String>"
+    },
+    {
+      "method": "getPublicMethod(Class<?> cls, String methodName, Class<?>... parameterTypes)",
+      "exception_type": "NullPointerException, NoSuchMethodException",
+      "line": 907,
+      "guard_condition": "cls == null",
+      "throw_statement": "throws NoSuchMethodException; throw new NullPointerException(...)",
+      "stack_trace": "ClassUtils.getPublicMethod() -> checks cls null -> NPE; searches method -> NoSuchMethodException",
+      "non_ebt_example": "ClassUtils.getPublicMethod(String.class, \"length\") returns Method"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "class": "org.apache.commons.lang3.text.StrBuilder",
+  "methods": [
+    {
+      "method": "setLength(int length)",
+      "exception_type": "StringIndexOutOfBoundsException",
+      "line": 197,
+      "guard_condition": "length < 0",
+      "throw_statement": "throw new StringIndexOutOfBoundsException(length);",
+      "stack_trace": "StrBuilder.setLength() -> checks length < 0 -> throws StringIndexOutOfBoundsException",
+      "non_ebt_example": "StrBuilder sb = new StrBuilder(\"hello\"); sb.setLength(10) extends length"
+    },
+    {
+      "method": "charAt(int index)",
+      "exception_type": "StringIndexOutOfBoundsException",
+      "line": 305,
+      "guard_condition": "index < 0 || index >= size",
+      "throw_statement": "throw new StringIndexOutOfBoundsException(index);",
+      "stack_trace": "StrBuilder.charAt() -> checks index out of bounds -> throws StringIndexOutOfBoundsException",
+      "non_ebt_example": "StrBuilder sb = new StrBuilder(\"hello\"); sb.charAt(0) returns 'h'"
+    },
+    {
+      "method": "delete(int start, int end)",
+      "exception_type": "StringIndexOutOfBoundsException",
+      "line": 2122,
+      "guard_condition": "start < 0 || start > size",
+      "throw_statement": "throw new StringIndexOutOfBoundsException(startIndex);",
+      "stack_trace": "StrBuilder.delete() -> checks start invalid -> throws StringIndexOutOfBoundsException",
+      "non_ebt_example": "StrBuilder sb = new StrBuilder(\"hello\"); sb.delete(1, 3) returns \"hlo\""
+    }
+  ]
+}

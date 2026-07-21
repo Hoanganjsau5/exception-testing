@@ -1,0 +1,522 @@
+<problems>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ClassUtils_ESTest.java</file>
+  <line>189</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.ClassUtils_ESTest void test024()" />
+  <problem_class id="CatchMayIgnoreException" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Catch block may ignore exception</problem_class>
+  <description>Empty &lt;code&gt;catch&lt;/code&gt; block #loc</description>
+  <highlighted_element>catch</highlighted_element>
+  <language>JAVA</language>
+  <offset>8</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ClassUtils_ESTest.java</file>
+  <line>231</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.ClassUtils_ESTest void test027()" />
+  <problem_class id="CatchMayIgnoreException" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Catch block may ignore exception</problem_class>
+  <description>Empty &lt;code&gt;catch&lt;/code&gt; block #loc</description>
+  <highlighted_element>catch</highlighted_element>
+  <language>JAVA</language>
+  <offset>8</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ClassUtils_ESTest.java</file>
+  <line>272</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.ClassUtils_ESTest void test030()" />
+  <problem_class id="CatchMayIgnoreException" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Catch block may ignore exception</problem_class>
+  <description>Empty &lt;code&gt;catch&lt;/code&gt; block #loc</description>
+  <highlighted_element>catch</highlighted_element>
+  <language>JAVA</language>
+  <offset>8</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ClassUtils_ESTest.java</file>
+  <line>283</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.ClassUtils_ESTest void test031()" />
+  <problem_class id="CatchMayIgnoreException" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Catch block may ignore exception</problem_class>
+  <description>Empty &lt;code&gt;catch&lt;/code&gt; block #loc</description>
+  <highlighted_element>catch</highlighted_element>
+  <language>JAVA</language>
+  <offset>8</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ClassUtils_ESTest.java</file>
+  <line>294</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.ClassUtils_ESTest void test032()" />
+  <problem_class id="CatchMayIgnoreException" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Catch block may ignore exception</problem_class>
+  <description>Empty &lt;code&gt;catch&lt;/code&gt; block #loc</description>
+  <highlighted_element>catch</highlighted_element>
+  <language>JAVA</language>
+  <offset>8</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ClassUtils_ESTest.java</file>
+  <line>426</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.ClassUtils_ESTest void test049()" />
+  <problem_class id="CatchMayIgnoreException" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Catch block may ignore exception</problem_class>
+  <description>Empty &lt;code&gt;catch&lt;/code&gt; block #loc</description>
+  <highlighted_element>catch</highlighted_element>
+  <language>JAVA</language>
+  <offset>8</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ClassUtils_ESTest.java</file>
+  <line>580</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.ClassUtils_ESTest void test071()" />
+  <problem_class id="CatchMayIgnoreException" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Catch block may ignore exception</problem_class>
+  <description>Empty &lt;code&gt;catch&lt;/code&gt; block #loc</description>
+  <highlighted_element>catch</highlighted_element>
+  <language>JAVA</language>
+  <offset>8</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ClassUtils_ESTest.java</file>
+  <line>590</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.ClassUtils_ESTest void test072()" />
+  <problem_class id="CatchMayIgnoreException" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Catch block may ignore exception</problem_class>
+  <description>Empty &lt;code&gt;catch&lt;/code&gt; block #loc</description>
+  <highlighted_element>catch</highlighted_element>
+  <language>JAVA</language>
+  <offset>8</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ObjectUtils_ESTest_scaffolding.java</file>
+  <line>42</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.ObjectUtils_ESTest_scaffolding void initEvoSuiteFramework()" />
+  <problem_class id="CatchMayIgnoreException" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Catch block may ignore exception</problem_class>
+  <description>Empty &lt;code&gt;catch&lt;/code&gt; block #loc</description>
+  <highlighted_element>catch</highlighted_element>
+  <language>JAVA</language>
+  <offset>50</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/Range_ESTest_scaffolding.java</file>
+  <line>42</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.Range_ESTest_scaffolding void initEvoSuiteFramework()" />
+  <problem_class id="CatchMayIgnoreException" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Catch block may ignore exception</problem_class>
+  <description>Empty &lt;code&gt;catch&lt;/code&gt; block #loc</description>
+  <highlighted_element>catch</highlighted_element>
+  <language>JAVA</language>
+  <offset>50</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>10910</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test202()" />
+  <problem_class id="CatchMayIgnoreException" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Catch block may ignore exception</problem_class>
+  <description>Empty &lt;code&gt;catch&lt;/code&gt; block #loc</description>
+  <highlighted_element>catch</highlighted_element>
+  <language>JAVA</language>
+  <offset>8</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>13478</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test253()" />
+  <problem_class id="CatchMayIgnoreException" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Catch block may ignore exception</problem_class>
+  <description>Empty &lt;code&gt;catch&lt;/code&gt; block #loc</description>
+  <highlighted_element>catch</highlighted_element>
+  <language>JAVA</language>
+  <offset>8</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>17948</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test339()" />
+  <problem_class id="CatchMayIgnoreException" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Catch block may ignore exception</problem_class>
+  <description>Empty &lt;code&gt;catch&lt;/code&gt; block #loc</description>
+  <highlighted_element>catch</highlighted_element>
+  <language>JAVA</language>
+  <offset>8</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>21350</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test414()" />
+  <problem_class id="CatchMayIgnoreException" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Catch block may ignore exception</problem_class>
+  <description>Empty &lt;code&gt;catch&lt;/code&gt; block #loc</description>
+  <highlighted_element>catch</highlighted_element>
+  <language>JAVA</language>
+  <offset>8</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>25494</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test508()" />
+  <problem_class id="CatchMayIgnoreException" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Catch block may ignore exception</problem_class>
+  <description>Empty &lt;code&gt;catch&lt;/code&gt; block #loc</description>
+  <highlighted_element>catch</highlighted_element>
+  <language>JAVA</language>
+  <offset>8</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>27013</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test549()" />
+  <problem_class id="CatchMayIgnoreException" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Catch block may ignore exception</problem_class>
+  <description>Empty &lt;code&gt;catch&lt;/code&gt; block #loc</description>
+  <highlighted_element>catch</highlighted_element>
+  <language>JAVA</language>
+  <offset>8</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>29403</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test610()" />
+  <problem_class id="CatchMayIgnoreException" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Catch block may ignore exception</problem_class>
+  <description>Empty &lt;code&gt;catch&lt;/code&gt; block #loc</description>
+  <highlighted_element>catch</highlighted_element>
+  <language>JAVA</language>
+  <offset>8</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>33047</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test724()" />
+  <problem_class id="CatchMayIgnoreException" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Catch block may ignore exception</problem_class>
+  <description>Empty &lt;code&gt;catch&lt;/code&gt; block #loc</description>
+  <highlighted_element>catch</highlighted_element>
+  <language>JAVA</language>
+  <offset>8</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>34387</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test769()" />
+  <problem_class id="CatchMayIgnoreException" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Catch block may ignore exception</problem_class>
+  <description>Empty &lt;code&gt;catch&lt;/code&gt; block #loc</description>
+  <highlighted_element>catch</highlighted_element>
+  <language>JAVA</language>
+  <offset>8</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>36416</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test830()" />
+  <problem_class id="CatchMayIgnoreException" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Catch block may ignore exception</problem_class>
+  <description>Empty &lt;code&gt;catch&lt;/code&gt; block #loc</description>
+  <highlighted_element>catch</highlighted_element>
+  <language>JAVA</language>
+  <offset>8</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>36547</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test837()" />
+  <problem_class id="CatchMayIgnoreException" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Catch block may ignore exception</problem_class>
+  <description>Empty &lt;code&gt;catch&lt;/code&gt; block #loc</description>
+  <highlighted_element>catch</highlighted_element>
+  <language>JAVA</language>
+  <offset>8</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>36584</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test839()" />
+  <problem_class id="CatchMayIgnoreException" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Catch block may ignore exception</problem_class>
+  <description>Empty &lt;code&gt;catch&lt;/code&gt; block #loc</description>
+  <highlighted_element>catch</highlighted_element>
+  <language>JAVA</language>
+  <offset>8</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>37804</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test912()" />
+  <problem_class id="CatchMayIgnoreException" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Catch block may ignore exception</problem_class>
+  <description>Empty &lt;code&gt;catch&lt;/code&gt; block #loc</description>
+  <highlighted_element>catch</highlighted_element>
+  <language>JAVA</language>
+  <offset>8</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest_scaffolding.java</file>
+  <line>42</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest_scaffolding void initEvoSuiteFramework()" />
+  <problem_class id="CatchMayIgnoreException" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Catch block may ignore exception</problem_class>
+  <description>Empty &lt;code&gt;catch&lt;/code&gt; block #loc</description>
+  <highlighted_element>catch</highlighted_element>
+  <language>JAVA</language>
+  <offset>50</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/Validate_ESTest.java</file>
+  <line>1082</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.Validate_ESTest void test069()" />
+  <problem_class id="CatchMayIgnoreException" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Catch block may ignore exception</problem_class>
+  <description>Empty &lt;code&gt;catch&lt;/code&gt; block #loc</description>
+  <highlighted_element>catch</highlighted_element>
+  <language>JAVA</language>
+  <offset>8</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/Validate_ESTest.java</file>
+  <line>1094</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.Validate_ESTest void test070()" />
+  <problem_class id="CatchMayIgnoreException" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Catch block may ignore exception</problem_class>
+  <description>Empty &lt;code&gt;catch&lt;/code&gt; block #loc</description>
+  <highlighted_element>catch</highlighted_element>
+  <language>JAVA</language>
+  <offset>8</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/Validate_ESTest.java</file>
+  <line>1122</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.Validate_ESTest void test072()" />
+  <problem_class id="CatchMayIgnoreException" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Catch block may ignore exception</problem_class>
+  <description>Empty &lt;code&gt;catch&lt;/code&gt; block #loc</description>
+  <highlighted_element>catch</highlighted_element>
+  <language>JAVA</language>
+  <offset>8</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/Validate_ESTest.java</file>
+  <line>1133</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.Validate_ESTest void test073()" />
+  <problem_class id="CatchMayIgnoreException" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Catch block may ignore exception</problem_class>
+  <description>Empty &lt;code&gt;catch&lt;/code&gt; block #loc</description>
+  <highlighted_element>catch</highlighted_element>
+  <language>JAVA</language>
+  <offset>8</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/Validate_ESTest.java</file>
+  <line>1205</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.Validate_ESTest void test078()" />
+  <problem_class id="CatchMayIgnoreException" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Catch block may ignore exception</problem_class>
+  <description>Empty &lt;code&gt;catch&lt;/code&gt; block #loc</description>
+  <highlighted_element>catch</highlighted_element>
+  <language>JAVA</language>
+  <offset>8</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/Validate_ESTest_scaffolding.java</file>
+  <line>42</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.Validate_ESTest_scaffolding void initEvoSuiteFramework()" />
+  <problem_class id="CatchMayIgnoreException" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Catch block may ignore exception</problem_class>
+  <description>Empty &lt;code&gt;catch&lt;/code&gt; block #loc</description>
+  <highlighted_element>catch</highlighted_element>
+  <language>JAVA</language>
+  <offset>50</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/math/Fraction_ESTest.java</file>
+  <line>1270</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3.math</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.math.Fraction_ESTest void test088()" />
+  <problem_class id="CatchMayIgnoreException" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Catch block may ignore exception</problem_class>
+  <description>Empty &lt;code&gt;catch&lt;/code&gt; block #loc</description>
+  <highlighted_element>catch</highlighted_element>
+  <language>JAVA</language>
+  <offset>8</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/math/Fraction_ESTest.java</file>
+  <line>1281</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3.math</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.math.Fraction_ESTest void test089()" />
+  <problem_class id="CatchMayIgnoreException" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Catch block may ignore exception</problem_class>
+  <description>Empty &lt;code&gt;catch&lt;/code&gt; block #loc</description>
+  <highlighted_element>catch</highlighted_element>
+  <language>JAVA</language>
+  <offset>8</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/math/Fraction_ESTest.java</file>
+  <line>2166</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3.math</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.math.Fraction_ESTest void test142()" />
+  <problem_class id="CatchMayIgnoreException" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Catch block may ignore exception</problem_class>
+  <description>Empty &lt;code&gt;catch&lt;/code&gt; block #loc</description>
+  <highlighted_element>catch</highlighted_element>
+  <language>JAVA</language>
+  <offset>8</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/math/Fraction_ESTest.java</file>
+  <line>2779</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3.math</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.math.Fraction_ESTest void test177()" />
+  <problem_class id="CatchMayIgnoreException" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Catch block may ignore exception</problem_class>
+  <description>Empty &lt;code&gt;catch&lt;/code&gt; block #loc</description>
+  <highlighted_element>catch</highlighted_element>
+  <language>JAVA</language>
+  <offset>8</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/math/NumberUtils_ESTest.java</file>
+  <line>688</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3.math</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.math.NumberUtils_ESTest void test084()" />
+  <problem_class id="CatchMayIgnoreException" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Catch block may ignore exception</problem_class>
+  <description>Empty &lt;code&gt;catch&lt;/code&gt; block #loc</description>
+  <highlighted_element>catch</highlighted_element>
+  <language>JAVA</language>
+  <offset>8</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/math/NumberUtils_ESTest.java</file>
+  <line>699</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3.math</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.math.NumberUtils_ESTest void test085()" />
+  <problem_class id="CatchMayIgnoreException" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Catch block may ignore exception</problem_class>
+  <description>Empty &lt;code&gt;catch&lt;/code&gt; block #loc</description>
+  <highlighted_element>catch</highlighted_element>
+  <language>JAVA</language>
+  <offset>8</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/math/NumberUtils_ESTest.java</file>
+  <line>824</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3.math</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.math.NumberUtils_ESTest void test096()" />
+  <problem_class id="CatchMayIgnoreException" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Catch block may ignore exception</problem_class>
+  <description>Empty &lt;code&gt;catch&lt;/code&gt; block #loc</description>
+  <highlighted_element>catch</highlighted_element>
+  <language>JAVA</language>
+  <offset>8</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/text/StrBuilder_ESTest_scaffolding.java</file>
+  <line>42</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3.text</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.text.StrBuilder_ESTest_scaffolding void initEvoSuiteFramework()" />
+  <problem_class id="CatchMayIgnoreException" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Catch block may ignore exception</problem_class>
+  <description>Empty &lt;code&gt;catch&lt;/code&gt; block #loc</description>
+  <highlighted_element>catch</highlighted_element>
+  <language>JAVA</language>
+  <offset>50</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/time/FastDateFormat_ESTest.java</file>
+  <line>448</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3.time</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.time.FastDateFormat_ESTest void test037()" />
+  <problem_class id="CatchMayIgnoreException" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Catch block may ignore exception</problem_class>
+  <description>Empty &lt;code&gt;catch&lt;/code&gt; block #loc</description>
+  <highlighted_element>catch</highlighted_element>
+  <language>JAVA</language>
+  <offset>8</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/time/FastDateFormat_ESTest_scaffolding.java</file>
+  <line>42</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3.time</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.time.FastDateFormat_ESTest_scaffolding void initEvoSuiteFramework()" />
+  <problem_class id="CatchMayIgnoreException" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Catch block may ignore exception</problem_class>
+  <description>Empty &lt;code&gt;catch&lt;/code&gt; block #loc</description>
+  <highlighted_element>catch</highlighted_element>
+  <language>JAVA</language>
+  <offset>50</offset>
+  <length>5</length>
+</problem>
+</problems>

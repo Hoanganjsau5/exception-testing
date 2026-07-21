@@ -1,0 +1,54 @@
+<problems>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>36366</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test829()" />
+  <problem_class id="MismatchedCollectionQueryUpdate" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Mismatched query and update of collection</problem_class>
+  <description>Contents of collection &lt;code&gt;stack0&lt;/code&gt; are queried, but never updated #loc</description>
+  <highlighted_element>stack0</highlighted_element>
+  <language>JAVA</language>
+  <offset>24</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>36501</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test834()" />
+  <problem_class id="MismatchedCollectionQueryUpdate" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Mismatched query and update of collection</problem_class>
+  <description>Contents of collection &lt;code&gt;linkedHashSet0&lt;/code&gt; are queried, but never updated #loc</description>
+  <highlighted_element>linkedHashSet0</highlighted_element>
+  <language>JAVA</language>
+  <offset>28</offset>
+  <length>14</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>36597</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test840()" />
+  <problem_class id="MismatchedCollectionQueryUpdate" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Mismatched query and update of collection</problem_class>
+  <description>Contents of collection &lt;code&gt;stack0&lt;/code&gt; are queried, but never updated #loc</description>
+  <highlighted_element>stack0</highlighted_element>
+  <language>JAVA</language>
+  <offset>24</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>37214</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test868()" />
+  <problem_class id="MismatchedCollectionQueryUpdate" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Mismatched query and update of collection</problem_class>
+  <description>Contents of collection &lt;code&gt;linkedList0&lt;/code&gt; are queried, but never updated #loc</description>
+  <highlighted_element>linkedList0</highlighted_element>
+  <language>JAVA</language>
+  <offset>25</offset>
+  <length>11</length>
+</problem>
+</problems>

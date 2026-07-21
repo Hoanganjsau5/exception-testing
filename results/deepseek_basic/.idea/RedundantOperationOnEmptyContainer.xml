@@ -1,0 +1,54 @@
+<problems>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>36367</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test829()" />
+  <problem_class id="RedundantOperationOnEmptyContainer" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Redundant operation on empty container</problem_class>
+  <description>Collection &lt;code&gt;stack0&lt;/code&gt; is always empty</description>
+  <highlighted_element>stack0</highlighted_element>
+  <language>JAVA</language>
+  <offset>39</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>36502</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test834()" />
+  <problem_class id="RedundantOperationOnEmptyContainer" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Redundant operation on empty container</problem_class>
+  <description>Collection &lt;code&gt;linkedHashSet0&lt;/code&gt; is always empty</description>
+  <highlighted_element>linkedHashSet0</highlighted_element>
+  <language>JAVA</language>
+  <offset>35</offset>
+  <length>14</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>36598</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test840()" />
+  <problem_class id="RedundantOperationOnEmptyContainer" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Redundant operation on empty container</problem_class>
+  <description>Collection &lt;code&gt;stack0&lt;/code&gt; is always empty</description>
+  <highlighted_element>stack0</highlighted_element>
+  <language>JAVA</language>
+  <offset>39</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>37215</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test868()" />
+  <problem_class id="RedundantOperationOnEmptyContainer" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Redundant operation on empty container</problem_class>
+  <description>Collection &lt;code&gt;linkedList0&lt;/code&gt; is always empty</description>
+  <highlighted_element>linkedList0</highlighted_element>
+  <language>JAVA</language>
+  <offset>35</offset>
+  <length>11</length>
+</problem>
+</problems>

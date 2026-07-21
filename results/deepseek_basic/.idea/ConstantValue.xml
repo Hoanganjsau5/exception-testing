@@ -1,0 +1,314 @@
+<problems>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_contextual/IstrueTest.java</file>
+  <line>8</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="IstrueTest void testIsTrueWithTrueExpression()" />
+  <problem_class id="ConstantValue" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Constant values</problem_class>
+  <description>Condition &lt;code&gt;1 &gt; 0&lt;/code&gt; is always &lt;code&gt;true&lt;/code&gt;</description>
+  <highlighted_element>1 &gt; 0</highlighted_element>
+  <language>JAVA</language>
+  <offset>60</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_contextual/IstrueTest.java</file>
+  <line>14</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="IstrueTest void testIsTrueWithFalseExpression()" />
+  <problem_class id="ConstantValue" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Constant values</problem_class>
+  <description>Condition &lt;code&gt;1 &lt; 0&lt;/code&gt; is always &lt;code&gt;false&lt;/code&gt;</description>
+  <highlighted_element>1 &lt; 0</highlighted_element>
+  <language>JAVA</language>
+  <offset>28</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>4427</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test083()" />
+  <problem_class id="ConstantValue" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Constant values</problem_class>
+  <description>Result of &lt;code&gt;stringArray1.equals((Object)stringArray0)&lt;/code&gt; is always 'false'</description>
+  <highlighted_element>stringArray1.equals((Object)stringArray0)</highlighted_element>
+  <language>JAVA</language>
+  <offset>18</offset>
+  <length>41</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>4956</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test091()" />
+  <problem_class id="ConstantValue" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Constant values</problem_class>
+  <description>Result of &lt;code&gt;locale_Category1.equals((Object)locale_Category0)&lt;/code&gt; is always 'false'</description>
+  <highlighted_element>locale_Category1.equals((Object)locale_Category0)</highlighted_element>
+  <language>JAVA</language>
+  <offset>18</offset>
+  <length>49</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>4972</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test091()" />
+  <problem_class id="ConstantValue" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Constant values</problem_class>
+  <description>Result of &lt;code&gt;locale_Category0.equals((Object)locale_Category1)&lt;/code&gt; is always 'false'</description>
+  <highlighted_element>locale_Category0.equals((Object)locale_Category1)</highlighted_element>
+  <language>JAVA</language>
+  <offset>18</offset>
+  <length>49</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>6873</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test129()" />
+  <problem_class id="ConstantValue" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Constant values</problem_class>
+  <description>Result of &lt;code&gt;stringArray1.equals((Object)stringArray0)&lt;/code&gt; is always 'false'</description>
+  <highlighted_element>stringArray1.equals((Object)stringArray0)</highlighted_element>
+  <language>JAVA</language>
+  <offset>18</offset>
+  <length>41</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>8312</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test155()" />
+  <problem_class id="ConstantValue" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Constant values</problem_class>
+  <description>Result of &lt;code&gt;charSequenceArray1.equals((Object)charSequenceArray0)&lt;/code&gt; is always 'false'</description>
+  <highlighted_element>charSequenceArray1.equals((Object)charSequenceArray0)</highlighted_element>
+  <language>JAVA</language>
+  <offset>18</offset>
+  <length>53</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>8332</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test155()" />
+  <problem_class id="ConstantValue" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Constant values</problem_class>
+  <description>Result of &lt;code&gt;charSequenceArray1.equals((Object)charSequenceArray0)&lt;/code&gt; is always 'false'</description>
+  <highlighted_element>charSequenceArray1.equals((Object)charSequenceArray0)</highlighted_element>
+  <language>JAVA</language>
+  <offset>18</offset>
+  <length>53</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>8357</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test155()" />
+  <problem_class id="ConstantValue" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Constant values</problem_class>
+  <description>Result of &lt;code&gt;charSequenceArray1.equals((Object)charSequenceArray0)&lt;/code&gt; is always 'false'</description>
+  <highlighted_element>charSequenceArray1.equals((Object)charSequenceArray0)</highlighted_element>
+  <language>JAVA</language>
+  <offset>18</offset>
+  <length>53</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>8363</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test155()" />
+  <problem_class id="ConstantValue" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Constant values</problem_class>
+  <description>Result of &lt;code&gt;charSequenceArray0.equals((Object)charSequenceArray1)&lt;/code&gt; is always 'false'</description>
+  <highlighted_element>charSequenceArray0.equals((Object)charSequenceArray1)</highlighted_element>
+  <language>JAVA</language>
+  <offset>18</offset>
+  <length>53</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>12536</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test232()" />
+  <problem_class id="ConstantValue" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Constant values</problem_class>
+  <description>Result of &lt;code&gt;stringArray1.equals((Object)stringArray0)&lt;/code&gt; is always 'false'</description>
+  <highlighted_element>stringArray1.equals((Object)stringArray0)</highlighted_element>
+  <language>JAVA</language>
+  <offset>18</offset>
+  <length>41</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>12546</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test232()" />
+  <problem_class id="ConstantValue" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Constant values</problem_class>
+  <description>Result of &lt;code&gt;stringArray0.equals((Object)stringArray1)&lt;/code&gt; is always 'false'</description>
+  <highlighted_element>stringArray0.equals((Object)stringArray1)</highlighted_element>
+  <language>JAVA</language>
+  <offset>18</offset>
+  <length>41</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>12547</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test232()" />
+  <problem_class id="ConstantValue" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Constant values</problem_class>
+  <description>Result of &lt;code&gt;stringArray1.equals((Object)stringArray0)&lt;/code&gt; is always 'false'</description>
+  <highlighted_element>stringArray1.equals((Object)stringArray0)</highlighted_element>
+  <language>JAVA</language>
+  <offset>18</offset>
+  <length>41</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>20548</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test396()" />
+  <problem_class id="ConstantValue" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Constant values</problem_class>
+  <description>Value &lt;code&gt;charSequenceArray0[2]&lt;/code&gt; is always 'null'</description>
+  <highlighted_element>charSequenceArray0[2]</highlighted_element>
+  <language>JAVA</language>
+  <offset>50</offset>
+  <length>21</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>23379</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test458()" />
+  <problem_class id="ConstantValue" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Constant values</problem_class>
+  <description>Result of &lt;code&gt;locale_Category1.equals((Object)locale_Category0)&lt;/code&gt; is always 'false'</description>
+  <highlighted_element>locale_Category1.equals((Object)locale_Category0)</highlighted_element>
+  <language>JAVA</language>
+  <offset>18</offset>
+  <length>49</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>23394</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test458()" />
+  <problem_class id="ConstantValue" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Constant values</problem_class>
+  <description>Result of &lt;code&gt;locale_Category1.equals((Object)locale_Category0)&lt;/code&gt; is always 'false'</description>
+  <highlighted_element>locale_Category1.equals((Object)locale_Category0)</highlighted_element>
+  <language>JAVA</language>
+  <offset>18</offset>
+  <length>49</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>25819</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test516()" />
+  <problem_class id="ConstantValue" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Constant values</problem_class>
+  <description>Result of &lt;code&gt;list0.size()&lt;/code&gt; is always '0'</description>
+  <highlighted_element>list0.size()</highlighted_element>
+  <language>JAVA</language>
+  <offset>22</offset>
+  <length>12</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>25820</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test516()" />
+  <problem_class id="ConstantValue" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Constant values</problem_class>
+  <description>Result of &lt;code&gt;list0.isEmpty()&lt;/code&gt; is always 'true'</description>
+  <highlighted_element>list0.isEmpty()</highlighted_element>
+  <language>JAVA</language>
+  <offset>17</offset>
+  <length>15</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>29320</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test606()" />
+  <problem_class id="ConstantValue" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Constant values</problem_class>
+  <description>Result of &lt;code&gt;stringArray1.equals((Object)stringArray0)&lt;/code&gt; is always 'false'</description>
+  <highlighted_element>stringArray1.equals((Object)stringArray0)</highlighted_element>
+  <language>JAVA</language>
+  <offset>18</offset>
+  <length>41</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>29327</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test606()" />
+  <problem_class id="ConstantValue" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Constant values</problem_class>
+  <description>Result of &lt;code&gt;stringArray1.equals((Object)stringArray0)&lt;/code&gt; is always 'false'</description>
+  <highlighted_element>stringArray1.equals((Object)stringArray0)</highlighted_element>
+  <language>JAVA</language>
+  <offset>18</offset>
+  <length>41</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>29338</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test606()" />
+  <problem_class id="ConstantValue" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Constant values</problem_class>
+  <description>Result of &lt;code&gt;stringArray1.equals((Object)stringArray0)&lt;/code&gt; is always 'false'</description>
+  <highlighted_element>stringArray1.equals((Object)stringArray0)</highlighted_element>
+  <language>JAVA</language>
+  <offset>18</offset>
+  <length>41</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/time/FastDateFormat_ESTest.java</file>
+  <line>623</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3.time</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.time.FastDateFormat_ESTest void test056()" />
+  <problem_class id="ConstantValue" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Constant values</problem_class>
+  <description>Value &lt;code&gt;date1&lt;/code&gt; is always 'null'</description>
+  <highlighted_element>date1</highlighted_element>
+  <language>JAVA</language>
+  <offset>58</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/time/FastDateFormat_ESTest.java</file>
+  <line>623</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3.time</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.time.FastDateFormat_ESTest void test056()" />
+  <problem_class id="ConstantValue" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Constant values</problem_class>
+  <description>Value &lt;code&gt;stringBuffer0&lt;/code&gt; is always 'null'</description>
+  <highlighted_element>stringBuffer0</highlighted_element>
+  <language>JAVA</language>
+  <offset>65</offset>
+  <length>13</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/time/FastDateFormat_ESTest.java</file>
+  <line>1117</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3.time</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.time.FastDateFormat_ESTest void test109()" />
+  <problem_class id="ConstantValue" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Constant values</problem_class>
+  <description>Value &lt;code&gt;fieldPosition0&lt;/code&gt; is always 'null'</description>
+  <highlighted_element>fieldPosition0</highlighted_element>
+  <language>JAVA</language>
+  <offset>93</offset>
+  <length>14</length>
+</problem>
+</problems>

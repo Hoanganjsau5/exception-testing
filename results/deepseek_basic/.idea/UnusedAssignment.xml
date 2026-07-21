@@ -1,0 +1,54 @@
+<problems>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/time/FastDateFormat_ESTest.java</file>
+  <line>389</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3.time</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.time.FastDateFormat_ESTest void test032()" />
+  <problem_class id="UnusedAssignment" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Unused assignment</problem_class>
+  <description>The value &lt;code&gt;new FastDateFormat(&quot;aT1&quot;, timeZone0, locale0)&lt;/code&gt; assigned to &lt;code&gt;fastDateFormat0&lt;/code&gt; is never used</description>
+  <highlighted_element>fastDateFormat0</highlighted_element>
+  <language>JAVA</language>
+  <offset>8</offset>
+  <length>15</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/time/FastDateFormat_ESTest.java</file>
+  <line>447</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3.time</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.time.FastDateFormat_ESTest void test037()" />
+  <problem_class id="UnusedAssignment" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Unused assignment</problem_class>
+  <description>The value &lt;code&gt;ZoneOffset.UTC&lt;/code&gt; assigned to &lt;code&gt;zoneOffset0&lt;/code&gt; is never used</description>
+  <highlighted_element>zoneOffset0</highlighted_element>
+  <language>JAVA</language>
+  <offset>6</offset>
+  <length>11</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/time/FastDateFormat_ESTest.java</file>
+  <line>524</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3.time</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.time.FastDateFormat_ESTest void test046()" />
+  <problem_class id="UnusedAssignment" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Unused assignment</problem_class>
+  <description>The value &lt;code&gt;new LinkedList&lt;Locale.LanguageRange&gt;()&lt;/code&gt; assigned to &lt;code&gt;linkedList0&lt;/code&gt; is never used</description>
+  <highlighted_element>linkedList0</highlighted_element>
+  <language>JAVA</language>
+  <offset>8</offset>
+  <length>11</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/time/FastDateFormat_ESTest.java</file>
+  <line>745</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3.time</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.time.FastDateFormat_ESTest void test066()" />
+  <problem_class id="UnusedAssignment" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Unused assignment</problem_class>
+  <description>The value &lt;code&gt;new MockGregorianCalendar(locale0)&lt;/code&gt; assigned to &lt;code&gt;mockGregorianCalendar0&lt;/code&gt; is never used</description>
+  <highlighted_element>mockGregorianCalendar0</highlighted_element>
+  <language>JAVA</language>
+  <offset>8</offset>
+  <length>22</length>
+</problem>
+</problems>

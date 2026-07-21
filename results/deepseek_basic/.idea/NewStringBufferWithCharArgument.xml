@@ -1,0 +1,41 @@
+<problems>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/text/StrBuilder_ESTest.java</file>
+  <line>1354</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3.text</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.text.StrBuilder_ESTest void test031()" />
+  <problem_class id="NewStringBufferWithCharArgument" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">StringBuilder constructor call with 'char' argument</problem_class>
+  <description>&lt;code&gt;new StringBuilder()&lt;/code&gt; with argument of type 'char' #loc</description>
+  <highlighted_element>StringBuilder</highlighted_element>
+  <language>JAVA</language>
+  <offset>41</offset>
+  <length>13</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/text/StrBuilder_ESTest.java</file>
+  <line>3707</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3.text</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.text.StrBuilder_ESTest void test092()" />
+  <problem_class id="NewStringBufferWithCharArgument" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">StringBuilder constructor call with 'char' argument</problem_class>
+  <description>&lt;code&gt;new StringBuilder()&lt;/code&gt; with argument of type 'char' #loc</description>
+  <highlighted_element>StringBuilder</highlighted_element>
+  <language>JAVA</language>
+  <offset>41</offset>
+  <length>13</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/text/StrBuilder_ESTest.java</file>
+  <line>5637</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3.text</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.text.StrBuilder_ESTest void test150()" />
+  <problem_class id="NewStringBufferWithCharArgument" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">StringBuilder constructor call with 'char' argument</problem_class>
+  <description>&lt;code&gt;new StringBuilder()&lt;/code&gt; with argument of type 'char' #loc</description>
+  <highlighted_element>StringBuilder</highlighted_element>
+  <language>JAVA</language>
+  <offset>41</offset>
+  <length>13</length>
+</problem>
+</problems>

@@ -1,0 +1,158 @@
+<problems>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>4401</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test082()" />
+  <problem_class id="GrazieInspection" severity="GRAMMAR_ERROR" attribute_key="GRAMMAR_ERROR">Grammar</problem_class>
+  <description>Unpaired symbol: '[' seems to be missing</description>
+  <highlighted_element>]</highlighted_element>
+  <language>JAVA</language>
+  <offset>12</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>4401</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test082()" />
+  <problem_class id="GrazieInspection" severity="GRAMMAR_ERROR" attribute_key="GRAMMAR_ERROR">Grammar</problem_class>
+  <description>Unpaired symbol: '[' seems to be missing</description>
+  <highlighted_element>]</highlighted_element>
+  <language>JAVA</language>
+  <offset>15</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>4401</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test082()" />
+  <problem_class id="GrazieInspection" severity="GRAMMAR_ERROR" attribute_key="GRAMMAR_ERROR">Grammar</problem_class>
+  <description>Unpaired symbol: '[' seems to be missing</description>
+  <highlighted_element>]</highlighted_element>
+  <language>JAVA</language>
+  <offset>17</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>19114</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test361()" />
+  <problem_class id="GrazieInspection" severity="GRAMMAR_ERROR" attribute_key="GRAMMAR_ERROR">Grammar</problem_class>
+  <description>Unpaired symbol: '(' seems to be missing</description>
+  <highlighted_element>)</highlighted_element>
+  <language>JAVA</language>
+  <offset>31</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>19115</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test361()" />
+  <problem_class id="GrazieInspection" severity="GRAMMAR_ERROR" attribute_key="GRAMMAR_ERROR">Grammar</problem_class>
+  <description>Unpaired symbol: '(' seems to be missing</description>
+  <highlighted_element>)</highlighted_element>
+  <language>JAVA</language>
+  <offset>16</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>22549</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test441()" />
+  <problem_class id="GrazieInspection" severity="GRAMMAR_ERROR" attribute_key="GRAMMAR_ERROR">Grammar</problem_class>
+  <description>Unpaired symbol: '(' seems to be missing</description>
+  <highlighted_element>)</highlighted_element>
+  <language>JAVA</language>
+  <offset>31</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>22550</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test441()" />
+  <problem_class id="GrazieInspection" severity="GRAMMAR_ERROR" attribute_key="GRAMMAR_ERROR">Grammar</problem_class>
+  <description>Unpaired symbol: '(' seems to be missing</description>
+  <highlighted_element>)</highlighted_element>
+  <language>JAVA</language>
+  <offset>16</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/Validate_ESTest.java</file>
+  <line>1107</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.Validate_ESTest void test071()" />
+  <problem_class id="GrazieInspection" severity="GRAMMAR_ERROR" attribute_key="GRAMMAR_ERROR">Grammar</problem_class>
+  <description>Unpaired symbol: '(' seems to be missing</description>
+  <highlighted_element>)</highlighted_element>
+  <language>JAVA</language>
+  <offset>31</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/Validate_ESTest.java</file>
+  <line>1108</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.Validate_ESTest void test071()" />
+  <problem_class id="GrazieInspection" severity="GRAMMAR_ERROR" attribute_key="GRAMMAR_ERROR">Grammar</problem_class>
+  <description>Unpaired symbol: '(' seems to be missing</description>
+  <highlighted_element>)</highlighted_element>
+  <language>JAVA</language>
+  <offset>14</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/math/NumberUtils_ESTest.java</file>
+  <line>1459</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3.math</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.math.NumberUtils_ESTest void test185()" />
+  <problem_class id="GrazieInspection" severity="GRAMMAR_ERROR" attribute_key="GRAMMAR_ERROR">Grammar</problem_class>
+  <description>Unpaired symbol: ']' seems to be missing</description>
+  <highlighted_element>[</highlighted_element>
+  <language>JAVA</language>
+  <offset>12</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/math/NumberUtils_ESTest.java</file>
+  <line>1543</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3.math</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.math.NumberUtils_ESTest void test191()" />
+  <problem_class id="GrazieInspection" severity="GRAMMAR_ERROR" attribute_key="GRAMMAR_ERROR">Grammar</problem_class>
+  <description>Unpaired symbol: '&quot;' seems to be missing</description>
+  <highlighted_element>&quot;</highlighted_element>
+  <language>JAVA</language>
+  <offset>13</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/time/DateUtils_ESTest.java</file>
+  <line>1660</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3.time</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.time.DateUtils_ESTest void test135()" />
+  <problem_class id="GrazieInspection" severity="GRAMMAR_ERROR" attribute_key="GRAMMAR_ERROR">Grammar</problem_class>
+  <description>Unpaired symbol: ''' seems to be missing</description>
+  <highlighted_element>'</highlighted_element>
+  <language>JAVA</language>
+  <offset>40</offset>
+  <length>1</length>
+</problem>
+</problems>

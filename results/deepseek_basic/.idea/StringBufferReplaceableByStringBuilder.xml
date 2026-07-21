@@ -1,0 +1,15 @@
+<problems>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/time/FastDateFormat_ESTest.java</file>
+  <line>549</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3.time</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.time.FastDateFormat_ESTest void test048()" />
+  <problem_class id="StringBufferReplaceableByStringBuilder" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">'StringBuffer' may be 'StringBuilder'</problem_class>
+  <description>&lt;code&gt;StringBuffer stringBuffer0&lt;/code&gt; may be declared as 'StringBuilder' #loc</description>
+  <highlighted_element>stringBuffer0</highlighted_element>
+  <language>JAVA</language>
+  <offset>19</offset>
+  <length>13</length>
+</problem>
+</problems>

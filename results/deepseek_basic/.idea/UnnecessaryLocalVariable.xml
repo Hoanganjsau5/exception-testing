@@ -1,0 +1,28 @@
+<problems>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/text/StrBuilder_ESTest.java</file>
+  <line>4358</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3.text</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.text.StrBuilder_ESTest void test110()" />
+  <problem_class id="UnnecessaryLocalVariable" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Redundant local variable</problem_class>
+  <description>Local variable &lt;code&gt;charArray0&lt;/code&gt; is redundant #loc</description>
+  <highlighted_element>charArray0</highlighted_element>
+  <language>JAVA</language>
+  <offset>13</offset>
+  <length>10</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/text/StrBuilder_ESTest.java</file>
+  <line>4689</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3.text</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.text.StrBuilder_ESTest void test119()" />
+  <problem_class id="UnnecessaryLocalVariable" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Redundant local variable</problem_class>
+  <description>Local variable &lt;code&gt;charArray0&lt;/code&gt; is redundant #loc</description>
+  <highlighted_element>charArray0</highlighted_element>
+  <language>JAVA</language>
+  <offset>13</offset>
+  <length>10</length>
+</problem>
+</problems>

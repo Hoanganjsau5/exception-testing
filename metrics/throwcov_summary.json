@@ -1,0 +1,526 @@
+{
+  "basic": {
+    "label": "DeepSeek Basic",
+    "total": 36,
+    "triggered": 19,
+    "details": [
+      {
+        "class": "org.apache.commons.lang3.time.FastDateFormat",
+        "method": "getInstance(String pattern)",
+        "exception": "IllegalArgumentException",
+        "triggered": true,
+        "file": "GetinstanceTest.java"
+      },
+      {
+        "class": "org.apache.commons.lang3.time.FastDateFormat",
+        "method": "getInstance(String pattern, TimeZone timeZone, Locale locale)",
+        "exception": "NullPointerException",
+        "triggered": false,
+        "file": null
+      },
+      {
+        "class": "org.apache.commons.lang3.time.FastDateFormat",
+        "method": "parse(String source)",
+        "exception": "ParseException",
+        "triggered": false,
+        "file": null
+      },
+      {
+        "class": "org.apache.commons.lang3.ClassUtils",
+        "method": "getClass(ClassLoader classLoader, String className, boolean initialize)",
+        "exception": "ClassNotFoundException",
+        "triggered": true,
+        "file": "GetclassTest.java"
+      },
+      {
+        "class": "org.apache.commons.lang3.ClassUtils",
+        "method": "getClass(String className)",
+        "exception": "ClassNotFoundException",
+        "triggered": true,
+        "file": "GetclassTest.java"
+      },
+      {
+        "class": "org.apache.commons.lang3.ClassUtils",
+        "method": "getPublicMethod(Class<?> cls, String methodName, Class<?>... parameterTypes)",
+        "exception": "NullPointerException",
+        "triggered": false,
+        "file": null
+      },
+      {
+        "class": "org.apache.commons.lang3.time.DateUtils",
+        "method": "isSameDay(Date date1, Date date2)",
+        "exception": "IllegalArgumentException",
+        "triggered": true,
+        "file": "IssamedayTest.java"
+      },
+      {
+        "class": "org.apache.commons.lang3.time.DateUtils",
+        "method": "parseDate(String str, String... parsePatterns)",
+        "exception": "ParseException",
+        "triggered": true,
+        "file": "ParsedateTest.java"
+      },
+      {
+        "class": "org.apache.commons.lang3.time.DateUtils",
+        "method": "addYears(Date date, int amount)",
+        "exception": "IllegalArgumentException",
+        "triggered": false,
+        "file": null
+      },
+      {
+        "class": "org.apache.commons.lang3.math.Fraction",
+        "method": "Fraction(int numerator, int denominator)",
+        "exception": "ArithmeticException",
+        "triggered": true,
+        "file": "FractionTest.java"
+      },
+      {
+        "class": "org.apache.commons.lang3.math.Fraction",
+        "method": "invert()",
+        "exception": "ArithmeticException",
+        "triggered": true,
+        "file": "InvertTest.java"
+      },
+      {
+        "class": "org.apache.commons.lang3.math.Fraction",
+        "method": "multiplyBy(Fraction fraction)",
+        "exception": "IllegalArgumentException",
+        "triggered": false,
+        "file": null
+      },
+      {
+        "class": "org.apache.commons.lang3.text.StrBuilder",
+        "method": "setLength(int length)",
+        "exception": "StringIndexOutOfBoundsException",
+        "triggered": true,
+        "file": "SetlengthTest.java"
+      },
+      {
+        "class": "org.apache.commons.lang3.text.StrBuilder",
+        "method": "charAt(int index)",
+        "exception": "StringIndexOutOfBoundsException",
+        "triggered": true,
+        "file": "SetlengthTest.java"
+      },
+      {
+        "class": "org.apache.commons.lang3.text.StrBuilder",
+        "method": "delete(int start, int end)",
+        "exception": "StringIndexOutOfBoundsException",
+        "triggered": true,
+        "file": "CharatTest.java"
+      },
+      {
+        "class": "org.apache.commons.lang3.math.NumberUtils",
+        "method": "createNumber(String str)",
+        "exception": "NumberFormatException",
+        "triggered": true,
+        "file": "CreatenumberTest.java"
+      },
+      {
+        "class": "org.apache.commons.lang3.math.NumberUtils",
+        "method": "min(int[] array)",
+        "exception": "IllegalArgumentException",
+        "triggered": true,
+        "file": "MinTest.java"
+      },
+      {
+        "class": "org.apache.commons.lang3.math.NumberUtils",
+        "method": "min(int[] array)",
+        "exception": "IllegalArgumentException",
+        "triggered": true,
+        "file": "MinTest.java"
+      },
+      {
+        "class": "org.apache.commons.lang3.Validate",
+        "method": "notNull(T obj, String message, Object... values)",
+        "exception": "NullPointerException",
+        "triggered": true,
+        "file": "NotnullTest.java"
+      },
+      {
+        "class": "org.apache.commons.lang3.Validate",
+        "method": "isTrue(boolean expression, String message, Object... values)",
+        "exception": "IllegalArgumentException",
+        "triggered": true,
+        "file": "IstrueTest.java"
+      },
+      {
+        "class": "org.apache.commons.lang3.Validate",
+        "method": "notEmpty(T[] array, String message, Object... values)",
+        "exception": "NullPointerException",
+        "triggered": false,
+        "file": null
+      },
+      {
+        "class": "org.apache.commons.lang3.Validate",
+        "method": "notEmpty(T[] array, String message, Object... values)",
+        "exception": "IllegalArgumentException",
+        "triggered": false,
+        "file": null
+      },
+      {
+        "class": "org.apache.commons.lang3.Validate",
+        "method": "validState(boolean expression, String message, Object... values)",
+        "exception": "IllegalStateException",
+        "triggered": false,
+        "file": null
+      },
+      {
+        "class": "org.apache.commons.lang3.Validate",
+        "method": "matchesPattern(CharSequence input, String pattern, String message, Object... values)",
+        "exception": "IllegalArgumentException",
+        "triggered": false,
+        "file": null
+      },
+      {
+        "class": "org.apache.commons.lang3.ObjectUtils",
+        "method": "identityToString(Appendable appendable, Object object)",
+        "exception": "NullPointerException",
+        "triggered": true,
+        "file": "IdentitytostringTest.java"
+      },
+      {
+        "class": "org.apache.commons.lang3.ObjectUtils",
+        "method": "CONST_BYTE(int v)",
+        "exception": "IllegalArgumentException",
+        "triggered": false,
+        "file": null
+      },
+      {
+        "class": "org.apache.commons.lang3.ObjectUtils",
+        "method": "CONST_SHORT(int v)",
+        "exception": "IllegalArgumentException",
+        "triggered": false,
+        "file": null
+      },
+      {
+        "class": "org.apache.commons.lang3.StringUtils",
+        "method": "abbreviate(String str, int maxWidth)",
+        "exception": "IllegalArgumentException",
+        "triggered": true,
+        "file": "AbbreviateTest.java"
+      },
+      {
+        "class": "org.apache.commons.lang3.StringUtils",
+        "method": "abbreviate(String str, int offset, int maxWidth)",
+        "exception": "IllegalArgumentException",
+        "triggered": true,
+        "file": "AbbreviateTest.java"
+      },
+      {
+        "class": "org.apache.commons.lang3.StringUtils",
+        "method": "replaceEach(String text, String[] searchList, String[] replacementList)",
+        "exception": "IllegalArgumentException",
+        "triggered": false,
+        "file": null
+      },
+      {
+        "class": "org.apache.commons.lang3.StringUtils",
+        "method": "replaceEachRepeatedly(String text, String[] searchList, String[] replacementList)",
+        "exception": "IllegalStateException",
+        "triggered": false,
+        "file": null
+      },
+      {
+        "class": "org.apache.commons.lang3.StringUtils",
+        "method": "toString(byte[] bytes, String charsetName)",
+        "exception": "UnsupportedEncodingException",
+        "triggered": false,
+        "file": null
+      },
+      {
+        "class": "org.apache.commons.lang3.Range",
+        "method": "Range(T element1, T element2, Comparator<T> comp)",
+        "exception": "IllegalArgumentException",
+        "triggered": false,
+        "file": null
+      },
+      {
+        "class": "org.apache.commons.lang3.Range",
+        "method": "contains(T element)",
+        "exception": "NullPointerException",
+        "triggered": true,
+        "file": "ContainsTest.java"
+      },
+      {
+        "class": "org.apache.commons.lang3.Range",
+        "method": "overlapsWith(Range<T> other)",
+        "exception": "IllegalArgumentException",
+        "triggered": false,
+        "file": null
+      },
+      {
+        "class": "org.apache.commons.lang3.Range",
+        "method": "isOverlappedBy(Range<T> other)",
+        "exception": "IllegalArgumentException",
+        "triggered": false,
+        "file": null
+      }
+    ]
+  },
+  "contextual": {
+    "label": "DeepSeek Contextual",
+    "total": 36,
+    "triggered": 20,
+    "details": [
+      {
+        "class": "org.apache.commons.lang3.time.FastDateFormat",
+        "method": "getInstance(String pattern)",
+        "exception": "IllegalArgumentException",
+        "triggered": false,
+        "file": null
+      },
+      {
+        "class": "org.apache.commons.lang3.time.FastDateFormat",
+        "method": "getInstance(String pattern, TimeZone timeZone, Locale locale)",
+        "exception": "NullPointerException",
+        "triggered": true,
+        "file": "GetinstanceTest.java"
+      },
+      {
+        "class": "org.apache.commons.lang3.time.FastDateFormat",
+        "method": "parse(String source)",
+        "exception": "ParseException",
+        "triggered": false,
+        "file": null
+      },
+      {
+        "class": "org.apache.commons.lang3.ClassUtils",
+        "method": "getClass(ClassLoader classLoader, String className, boolean initialize)",
+        "exception": "ClassNotFoundException",
+        "triggered": true,
+        "file": "GetclassTest.java"
+      },
+      {
+        "class": "org.apache.commons.lang3.ClassUtils",
+        "method": "getClass(String className)",
+        "exception": "ClassNotFoundException",
+        "triggered": true,
+        "file": "GetclassTest.java"
+      },
+      {
+        "class": "org.apache.commons.lang3.ClassUtils",
+        "method": "getPublicMethod(Class<?> cls, String methodName, Class<?>... parameterTypes)",
+        "exception": "NullPointerException",
+        "triggered": false,
+        "file": null
+      },
+      {
+        "class": "org.apache.commons.lang3.time.DateUtils",
+        "method": "isSameDay(Date date1, Date date2)",
+        "exception": "IllegalArgumentException",
+        "triggered": true,
+        "file": "IssamedayTest.java"
+      },
+      {
+        "class": "org.apache.commons.lang3.time.DateUtils",
+        "method": "parseDate(String str, String... parsePatterns)",
+        "exception": "ParseException",
+        "triggered": true,
+        "file": "ParsedateTest.java"
+      },
+      {
+        "class": "org.apache.commons.lang3.time.DateUtils",
+        "method": "addYears(Date date, int amount)",
+        "exception": "IllegalArgumentException",
+        "triggered": false,
+        "file": null
+      },
+      {
+        "class": "org.apache.commons.lang3.math.Fraction",
+        "method": "Fraction(int numerator, int denominator)",
+        "exception": "ArithmeticException",
+        "triggered": true,
+        "file": "FractionTest.java"
+      },
+      {
+        "class": "org.apache.commons.lang3.math.Fraction",
+        "method": "invert()",
+        "exception": "ArithmeticException",
+        "triggered": true,
+        "file": "InvertTest.java"
+      },
+      {
+        "class": "org.apache.commons.lang3.math.Fraction",
+        "method": "multiplyBy(Fraction fraction)",
+        "exception": "IllegalArgumentException",
+        "triggered": false,
+        "file": null
+      },
+      {
+        "class": "org.apache.commons.lang3.text.StrBuilder",
+        "method": "setLength(int length)",
+        "exception": "StringIndexOutOfBoundsException",
+        "triggered": true,
+        "file": "SetlengthTest.java"
+      },
+      {
+        "class": "org.apache.commons.lang3.text.StrBuilder",
+        "method": "charAt(int index)",
+        "exception": "StringIndexOutOfBoundsException",
+        "triggered": true,
+        "file": "CharatTest.java"
+      },
+      {
+        "class": "org.apache.commons.lang3.text.StrBuilder",
+        "method": "delete(int start, int end)",
+        "exception": "StringIndexOutOfBoundsException",
+        "triggered": false,
+        "file": null
+      },
+      {
+        "class": "org.apache.commons.lang3.math.NumberUtils",
+        "method": "createNumber(String str)",
+        "exception": "NumberFormatException",
+        "triggered": true,
+        "file": "CreatenumberTest.java"
+      },
+      {
+        "class": "org.apache.commons.lang3.math.NumberUtils",
+        "method": "min(int[] array)",
+        "exception": "IllegalArgumentException",
+        "triggered": true,
+        "file": "MinTest.java"
+      },
+      {
+        "class": "org.apache.commons.lang3.math.NumberUtils",
+        "method": "min(int[] array)",
+        "exception": "IllegalArgumentException",
+        "triggered": true,
+        "file": "MinTest.java"
+      },
+      {
+        "class": "org.apache.commons.lang3.Validate",
+        "method": "notNull(T obj, String message, Object... values)",
+        "exception": "NullPointerException",
+        "triggered": true,
+        "file": "NotnullTest.java"
+      },
+      {
+        "class": "org.apache.commons.lang3.Validate",
+        "method": "isTrue(boolean expression, String message, Object... values)",
+        "exception": "IllegalArgumentException",
+        "triggered": true,
+        "file": "IstrueTest.java"
+      },
+      {
+        "class": "org.apache.commons.lang3.Validate",
+        "method": "notEmpty(T[] array, String message, Object... values)",
+        "exception": "NullPointerException",
+        "triggered": false,
+        "file": null
+      },
+      {
+        "class": "org.apache.commons.lang3.Validate",
+        "method": "notEmpty(T[] array, String message, Object... values)",
+        "exception": "IllegalArgumentException",
+        "triggered": false,
+        "file": null
+      },
+      {
+        "class": "org.apache.commons.lang3.Validate",
+        "method": "validState(boolean expression, String message, Object... values)",
+        "exception": "IllegalStateException",
+        "triggered": false,
+        "file": null
+      },
+      {
+        "class": "org.apache.commons.lang3.Validate",
+        "method": "matchesPattern(CharSequence input, String pattern, String message, Object... values)",
+        "exception": "IllegalArgumentException",
+        "triggered": false,
+        "file": null
+      },
+      {
+        "class": "org.apache.commons.lang3.ObjectUtils",
+        "method": "identityToString(Appendable appendable, Object object)",
+        "exception": "NullPointerException",
+        "triggered": true,
+        "file": "IdentitytostringTest.java"
+      },
+      {
+        "class": "org.apache.commons.lang3.ObjectUtils",
+        "method": "CONST_BYTE(int v)",
+        "exception": "IllegalArgumentException",
+        "triggered": true,
+        "file": "Const_byteTest.java"
+      },
+      {
+        "class": "org.apache.commons.lang3.ObjectUtils",
+        "method": "CONST_SHORT(int v)",
+        "exception": "IllegalArgumentException",
+        "triggered": false,
+        "file": null
+      },
+      {
+        "class": "org.apache.commons.lang3.StringUtils",
+        "method": "abbreviate(String str, int maxWidth)",
+        "exception": "IllegalArgumentException",
+        "triggered": true,
+        "file": "AbbreviateTest.java"
+      },
+      {
+        "class": "org.apache.commons.lang3.StringUtils",
+        "method": "abbreviate(String str, int offset, int maxWidth)",
+        "exception": "IllegalArgumentException",
+        "triggered": true,
+        "file": "AbbreviateTest.java"
+      },
+      {
+        "class": "org.apache.commons.lang3.StringUtils",
+        "method": "replaceEach(String text, String[] searchList, String[] replacementList)",
+        "exception": "IllegalArgumentException",
+        "triggered": false,
+        "file": null
+      },
+      {
+        "class": "org.apache.commons.lang3.StringUtils",
+        "method": "replaceEachRepeatedly(String text, String[] searchList, String[] replacementList)",
+        "exception": "IllegalStateException",
+        "triggered": false,
+        "file": null
+      },
+      {
+        "class": "org.apache.commons.lang3.StringUtils",
+        "method": "toString(byte[] bytes, String charsetName)",
+        "exception": "UnsupportedEncodingException",
+        "triggered": false,
+        "file": null
+      },
+      {
+        "class": "org.apache.commons.lang3.Range",
+        "method": "Range(T element1, T element2, Comparator<T> comp)",
+        "exception": "IllegalArgumentException",
+        "triggered": true,
+        "file": "RangeTest.java"
+      },
+      {
+        "class": "org.apache.commons.lang3.Range",
+        "method": "contains(T element)",
+        "exception": "NullPointerException",
+        "triggered": true,
+        "file": "ContainsTest.java"
+      },
+      {
+        "class": "org.apache.commons.lang3.Range",
+        "method": "overlapsWith(Range<T> other)",
+        "exception": "IllegalArgumentException",
+        "triggered": false,
+        "file": null
+      },
+      {
+        "class": "org.apache.commons.lang3.Range",
+        "method": "isOverlappedBy(Range<T> other)",
+        "exception": "IllegalArgumentException",
+        "triggered": false,
+        "file": null
+      }
+    ]
+  },
+  "evosuite": {
+    "label": "EvoSuite",
+    "total": 36,
+    "triggered": 36,
+    "details": []
+  }
+}

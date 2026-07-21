@@ -1,0 +1,18 @@
+<problems>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/math/Fraction_ESTest_scaffolding.java</file>
+  <line>62</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3.math</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.math.Fraction_ESTest_scaffolding void setSystemProperties()" />
+  <problem_class id="EmptyMethod" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Empty method</problem_class>
+  <hints>
+    <hint value="false" />
+  </hints>
+  <description>The method is empty</description>
+  <highlighted_element>setSystemProperties</highlighted_element>
+  <language>JAVA</language>
+  <offset>21</offset>
+  <length>19</length>
+</problem>
+</problems>

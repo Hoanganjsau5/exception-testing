@@ -1,0 +1,32 @@
+{
+  "class": "org.apache.commons.lang3.math.Fraction",
+  "methods": [
+    {
+      "method": "Fraction(int numerator, int denominator)",
+      "exception_type": "ArithmeticException",
+      "line": 143,
+      "guard_condition": "denominator == 0",
+      "throw_statement": "throw new ArithmeticException(\"The denominator must not be zero\");",
+      "stack_trace": "Fraction constructor -> checks denominator == 0 -> throws ArithmeticException",
+      "non_ebt_example": "new Fraction(1, 2) returns Fraction 1/2"
+    },
+    {
+      "method": "invert()",
+      "exception_type": "ArithmeticException",
+      "line": 491,
+      "guard_condition": "fraction represents zero",
+      "throw_statement": "throw new ArithmeticException(\"Unable to invert zero.\");",
+      "stack_trace": "Fraction.invert() -> checks zero -> throws ArithmeticException",
+      "non_ebt_example": "new Fraction(2, 3).invert() returns Fraction 3/2"
+    },
+    {
+      "method": "multiplyBy(Fraction fraction)",
+      "exception_type": "IllegalArgumentException",
+      "line": 742,
+      "guard_condition": "fraction == null",
+      "throw_statement": "throw new IllegalArgumentException(\"The fraction must not be null\");",
+      "stack_trace": "Fraction.multiplyBy() -> checks null -> throws IllegalArgumentException",
+      "non_ebt_example": "new Fraction(1, 2).multiplyBy(new Fraction(2, 3)) returns Fraction 1/3"
+    }
+  ]
+}

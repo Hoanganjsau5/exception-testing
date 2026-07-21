@@ -1,0 +1,142 @@
+<problems>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ClassUtils_ESTest_scaffolding.java</file>
+  <line>25</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="field" FQNAME="org.apache.commons.lang3.ClassUtils_ESTest_scaffolding threadStopper" />
+  <problem_class id="CanBeFinal" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Declaration can have 'final' modifier</problem_class>
+  <hints />
+  <description>Declaration can have final modifier</description>
+  <highlighted_element>threadStopper</highlighted_element>
+  <language>JAVA</language>
+  <offset>52</offset>
+  <length>13</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ObjectUtils_ESTest_scaffolding.java</file>
+  <line>26</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="field" FQNAME="org.apache.commons.lang3.ObjectUtils_ESTest_scaffolding threadStopper" />
+  <problem_class id="CanBeFinal" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Declaration can have 'final' modifier</problem_class>
+  <hints />
+  <description>Declaration can have final modifier</description>
+  <highlighted_element>threadStopper</highlighted_element>
+  <language>JAVA</language>
+  <offset>52</offset>
+  <length>13</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/Range_ESTest_scaffolding.java</file>
+  <line>26</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="field" FQNAME="org.apache.commons.lang3.Range_ESTest_scaffolding threadStopper" />
+  <problem_class id="CanBeFinal" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Declaration can have 'final' modifier</problem_class>
+  <hints />
+  <description>Declaration can have final modifier</description>
+  <highlighted_element>threadStopper</highlighted_element>
+  <language>JAVA</language>
+  <offset>52</offset>
+  <length>13</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest_scaffolding.java</file>
+  <line>26</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="field" FQNAME="org.apache.commons.lang3.StringUtils_ESTest_scaffolding threadStopper" />
+  <problem_class id="CanBeFinal" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Declaration can have 'final' modifier</problem_class>
+  <hints />
+  <description>Declaration can have final modifier</description>
+  <highlighted_element>threadStopper</highlighted_element>
+  <language>JAVA</language>
+  <offset>52</offset>
+  <length>13</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/Validate_ESTest_scaffolding.java</file>
+  <line>26</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="field" FQNAME="org.apache.commons.lang3.Validate_ESTest_scaffolding threadStopper" />
+  <problem_class id="CanBeFinal" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Declaration can have 'final' modifier</problem_class>
+  <hints />
+  <description>Declaration can have final modifier</description>
+  <highlighted_element>threadStopper</highlighted_element>
+  <language>JAVA</language>
+  <offset>52</offset>
+  <length>13</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/math/Fraction_ESTest_scaffolding.java</file>
+  <line>22</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3.math</package>
+  <entry_point TYPE="field" FQNAME="org.apache.commons.lang3.math.Fraction_ESTest_scaffolding threadStopper" />
+  <problem_class id="CanBeFinal" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Declaration can have 'final' modifier</problem_class>
+  <hints />
+  <description>Declaration can have final modifier</description>
+  <highlighted_element>threadStopper</highlighted_element>
+  <language>JAVA</language>
+  <offset>52</offset>
+  <length>13</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/math/NumberUtils_ESTest_scaffolding.java</file>
+  <line>25</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3.math</package>
+  <entry_point TYPE="field" FQNAME="org.apache.commons.lang3.math.NumberUtils_ESTest_scaffolding threadStopper" />
+  <problem_class id="CanBeFinal" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Declaration can have 'final' modifier</problem_class>
+  <hints />
+  <description>Declaration can have final modifier</description>
+  <highlighted_element>threadStopper</highlighted_element>
+  <language>JAVA</language>
+  <offset>52</offset>
+  <length>13</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/text/StrBuilder_ESTest_scaffolding.java</file>
+  <line>26</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3.text</package>
+  <entry_point TYPE="field" FQNAME="org.apache.commons.lang3.text.StrBuilder_ESTest_scaffolding threadStopper" />
+  <problem_class id="CanBeFinal" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Declaration can have 'final' modifier</problem_class>
+  <hints />
+  <description>Declaration can have final modifier</description>
+  <highlighted_element>threadStopper</highlighted_element>
+  <language>JAVA</language>
+  <offset>52</offset>
+  <length>13</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/time/DateUtils_ESTest_scaffolding.java</file>
+  <line>25</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3.time</package>
+  <entry_point TYPE="field" FQNAME="org.apache.commons.lang3.time.DateUtils_ESTest_scaffolding threadStopper" />
+  <problem_class id="CanBeFinal" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Declaration can have 'final' modifier</problem_class>
+  <hints />
+  <description>Declaration can have final modifier</description>
+  <highlighted_element>threadStopper</highlighted_element>
+  <language>JAVA</language>
+  <offset>52</offset>
+  <length>13</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/time/FastDateFormat_ESTest_scaffolding.java</file>
+  <line>26</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3.time</package>
+  <entry_point TYPE="field" FQNAME="org.apache.commons.lang3.time.FastDateFormat_ESTest_scaffolding threadStopper" />
+  <problem_class id="CanBeFinal" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Declaration can have 'final' modifier</problem_class>
+  <hints />
+  <description>Declaration can have final modifier</description>
+  <highlighted_element>threadStopper</highlighted_element>
+  <language>JAVA</language>
+  <offset>52</offset>
+  <length>13</length>
+</problem>
+</problems>

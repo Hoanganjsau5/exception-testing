@@ -1,0 +1,15 @@
+<problems>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/Validate_ESTest.java</file>
+  <line>1989</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.Validate_ESTest void test136()" />
+  <problem_class id="CollectionAddedToSelf" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Collection added to itself</problem_class>
+  <description>'add()' called on collection &lt;code&gt;arrayDeque0&lt;/code&gt; with itself as argument #loc</description>
+  <highlighted_element>arrayDeque0</highlighted_element>
+  <language>JAVA</language>
+  <offset>22</offset>
+  <length>11</length>
+</problem>
+</problems>

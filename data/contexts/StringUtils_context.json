@@ -1,0 +1,50 @@
+{
+  "class": "org.apache.commons.lang3.StringUtils",
+  "methods": [
+    {
+      "method": "abbreviate(String str, int maxWidth)",
+      "exception_type": "IllegalArgumentException",
+      "line": 6291,
+      "guard_condition": "if (maxWidth < 4)",
+      "throw_statement": "throw new IllegalArgumentException(\"Minimum abbreviation width is 4\");",
+      "stack_trace": "StringUtils.abbreviate() -> checks maxWidth < 4 -> throws IllegalArgumentException",
+      "non_ebt_example": "StringUtils.abbreviate(\"hello world\", 10) returns \"hello w...\""
+    },
+    {
+      "method": "abbreviate(String str, int offset, int maxWidth)",
+      "exception_type": "IllegalArgumentException",
+      "line": 6307,
+      "guard_condition": "if (maxWidth < 7)",
+      "throw_statement": "throw new IllegalArgumentException(\"Minimum abbreviation width with offset is 7\");",
+      "stack_trace": "StringUtils.abbreviate() -> checks maxWidth < 7 -> throws IllegalArgumentException",
+      "non_ebt_example": "StringUtils.abbreviate(\"hello world\", 2, 10) returns \"...o w...\""
+    },
+    {
+      "method": "replaceEach(String text, String[] searchList, String[] replacementList)",
+      "exception_type": "IllegalArgumentException",
+      "line": 4599,
+      "guard_condition": "if (searchList.length != replacementList.length)",
+      "throw_statement": "throw new IllegalArgumentException(\"Search and Replace array lengths don't match: \" + ...)",
+      "stack_trace": "StringUtils.replaceEach() -> checks array lengths -> throws IllegalArgumentException",
+      "non_ebt_example": "StringUtils.replaceEach(\"hello\", new String[]{\"l\"}, new String[]{\"x\"}) returns \"hexxo\""
+    },
+    {
+      "method": "replaceEachRepeatedly(String text, String[] searchList, String[] replacementList)",
+      "exception_type": "IllegalStateException",
+      "line": 4590,
+      "guard_condition": "if (infinite loop detected)",
+      "throw_statement": "throw new IllegalStateException(\"Aborting to protect against StackOverflowError - \" + ...)",
+      "stack_trace": "StringUtils.replaceEachRepeatedly() -> detects infinite loop -> throws IllegalStateException",
+      "non_ebt_example": "StringUtils.replaceEachRepeatedly(\"ab\", new String[]{\"a\", \"b\"}, new String[]{\"b\", \"a\"}) returns \"ba\""
+    },
+    {
+      "method": "toString(byte[] bytes, String charsetName)",
+      "exception_type": "UnsupportedEncodingException",
+      "line": 7352,
+      "guard_condition": "if (charsetName is not supported)",
+      "throw_statement": "throws UnsupportedEncodingException",
+      "stack_trace": "StringUtils.toString() -> calls new String(bytes, charsetName) -> throws UnsupportedEncodingException",
+      "non_ebt_example": "StringUtils.toString(new byte[]{72, 101, 108, 108, 111}, \"UTF-8\") returns \"Hello\""
+    }
+  ]
+}

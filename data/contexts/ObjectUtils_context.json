@@ -1,0 +1,32 @@
+{
+  "class": "org.apache.commons.lang3.ObjectUtils",
+  "methods": [
+    {
+      "method": "identityToString(Appendable appendable, Object object)",
+      "exception_type": "NullPointerException, IOException",
+      "line": 279,
+      "guard_condition": "object == null",
+      "throw_statement": "throw new NullPointerException(\"Cannot get the toString of a null identity\");",
+      "stack_trace": "ObjectUtils.identityToString() -> checks object null -> throws NullPointerException",
+      "non_ebt_example": "ObjectUtils.identityToString(new StringBuilder(), \"hello\") appends \"hello@hashcode\""
+    },
+    {
+      "method": "CONST_BYTE(int v)",
+      "exception_type": "IllegalArgumentException",
+      "line": 764,
+      "guard_condition": "v < -128 || v > 127",
+      "throw_statement": "throw new IllegalArgumentException(\"Supplied value must be a valid byte literal between -128 and 127: [\" + v + \"]\");",
+      "stack_trace": "ObjectUtils.CONST_BYTE() -> checks v out of range -> throws IllegalArgumentException",
+      "non_ebt_example": "ObjectUtils.CONST_BYTE(10) returns (byte)10"
+    },
+    {
+      "method": "CONST_SHORT(int v)",
+      "exception_type": "IllegalArgumentException",
+      "line": 826,
+      "guard_condition": "v < -32768 || v > 32767",
+      "throw_statement": "throw new IllegalArgumentException(\"Supplied value must be a valid short literal between -32768 and 32767: [\" + v + \"]\");",
+      "stack_trace": "ObjectUtils.CONST_SHORT() -> checks v out of range -> throws IllegalArgumentException",
+      "non_ebt_example": "ObjectUtils.CONST_SHORT(100) returns (short)100"
+    }
+  ]
+}

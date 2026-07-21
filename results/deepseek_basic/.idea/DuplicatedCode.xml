@@ -1,0 +1,626 @@
+<problems>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_basic/ParsedateTest.java</file>
+  <line>13</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="ParsedateTest void testParseDateWithValidPattern()" />
+  <problem_class id="DuplicatedCode" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Duplicated code fragment</problem_class>
+  <description>Duplicate code: lines 13-18</description>
+  <highlighted_element>Date result = DateUtils.parseDate(dateString, patterns);</highlighted_element>
+  <language>JAVA</language>
+  <offset>8</offset>
+  <length>56</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_basic/ParsedateTest.java</file>
+  <line>25</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="ParsedateTest void testParseDateWithMultiplePatterns()" />
+  <problem_class id="DuplicatedCode" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Duplicated code fragment</problem_class>
+  <description>Duplicate code: lines 25-30</description>
+  <highlighted_element>Date result = DateUtils.parseDate(dateString, patterns);</highlighted_element>
+  <language>JAVA</language>
+  <offset>8</offset>
+  <length>56</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_basic/ParsedateTest.java</file>
+  <line>71</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="ParsedateTest void testParseDateWithDifferentDateFormat()" />
+  <problem_class id="DuplicatedCode" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Duplicated code fragment</problem_class>
+  <description>Duplicate code: lines 71-76</description>
+  <highlighted_element>Date result = DateUtils.parseDate(dateString, patterns);</highlighted_element>
+  <language>JAVA</language>
+  <offset>8</offset>
+  <length>56</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ClassUtils_ESTest_scaffolding.java</file>
+  <line>31</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.ClassUtils_ESTest_scaffolding void initEvoSuiteFramework()" />
+  <problem_class id="DuplicatedCode" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Duplicated code fragment</problem_class>
+  <description>Duplicate code: lines 31-40</description>
+  <highlighted_element>org.evosuite.runtime.GuiSupport.initialize();</highlighted_element>
+  <language>JAVA</language>
+  <offset>4</offset>
+  <length>46</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ClassUtils_ESTest_scaffolding.java</file>
+  <line>51</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.ClassUtils_ESTest_scaffolding void initTestCase()" />
+  <problem_class id="DuplicatedCode" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Duplicated code fragment</problem_class>
+  <description>Duplicate code: lines 51-58</description>
+  <highlighted_element>threadStopper.storeCurrentThreads();</highlighted_element>
+  <language>JAVA</language>
+  <offset>4</offset>
+  <length>36</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ClassUtils_ESTest_scaffolding.java</file>
+  <line>63</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.ClassUtils_ESTest_scaffolding void doneWithTestCase()" />
+  <problem_class id="DuplicatedCode" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Duplicated code fragment</problem_class>
+  <description>Duplicate code: lines 63-69</description>
+  <highlighted_element>threadStopper.killAndJoinClientThreads();</highlighted_element>
+  <language>JAVA</language>
+  <offset>4</offset>
+  <length>41</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ClassUtils_ESTest_scaffolding.java</file>
+  <line>74</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.ClassUtils_ESTest_scaffolding void setSystemProperties()" />
+  <problem_class id="DuplicatedCode" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Duplicated code fragment</problem_class>
+  <description>Duplicate code: lines 74-82</description>
+  <highlighted_element>java.lang.System.setProperties((java.util.Properties) defaultProperties.clone());</highlighted_element>
+  <language>JAVA</language>
+  <offset>4</offset>
+  <length>82</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ObjectUtils_ESTest.java</file>
+  <line>499</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.ObjectUtils_ESTest void test53()" />
+  <problem_class id="DuplicatedCode" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Duplicated code fragment</problem_class>
+  <description>Duplicate code: lines 499-502</description>
+  <highlighted_element>TreeMap&lt;Object, ArrayDeque&lt;Integer&gt;&gt; treeMap0 = new TreeMap&lt;Object, ArrayDeque&lt;Integer&gt;&gt;();</highlighted_element>
+  <language>JAVA</language>
+  <offset>6</offset>
+  <length>91</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ObjectUtils_ESTest.java</file>
+  <line>508</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.ObjectUtils_ESTest void test54()" />
+  <problem_class id="DuplicatedCode" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Duplicated code fragment</problem_class>
+  <description>Duplicate code: lines 508-511</description>
+  <highlighted_element>TreeMap&lt;Object, ArrayDeque&lt;Integer&gt;&gt; treeMap0 = new TreeMap&lt;Object, ArrayDeque&lt;Integer&gt;&gt;();</highlighted_element>
+  <language>JAVA</language>
+  <offset>6</offset>
+  <length>91</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ObjectUtils_ESTest_scaffolding.java</file>
+  <line>32</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.ObjectUtils_ESTest_scaffolding void initEvoSuiteFramework()" />
+  <problem_class id="DuplicatedCode" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Duplicated code fragment</problem_class>
+  <description>Duplicate code: lines 32-42</description>
+  <highlighted_element>org.evosuite.runtime.GuiSupport.initialize();</highlighted_element>
+  <language>JAVA</language>
+  <offset>4</offset>
+  <length>46</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ObjectUtils_ESTest_scaffolding.java</file>
+  <line>53</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.ObjectUtils_ESTest_scaffolding void initTestCase()" />
+  <problem_class id="DuplicatedCode" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Duplicated code fragment</problem_class>
+  <description>Duplicate code: lines 53-60</description>
+  <highlighted_element>threadStopper.storeCurrentThreads();</highlighted_element>
+  <language>JAVA</language>
+  <offset>4</offset>
+  <length>36</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ObjectUtils_ESTest_scaffolding.java</file>
+  <line>65</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.ObjectUtils_ESTest_scaffolding void doneWithTestCase()" />
+  <problem_class id="DuplicatedCode" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Duplicated code fragment</problem_class>
+  <description>Duplicate code: lines 65-71</description>
+  <highlighted_element>threadStopper.killAndJoinClientThreads();</highlighted_element>
+  <language>JAVA</language>
+  <offset>4</offset>
+  <length>41</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/Range_ESTest.java</file>
+  <line>191</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.Range_ESTest void test11()" />
+  <problem_class id="DuplicatedCode" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Duplicated code fragment</problem_class>
+  <description>Duplicate code: lines 191-200</description>
+  <highlighted_element>char[] charArray0 = new char[0];</highlighted_element>
+  <language>JAVA</language>
+  <offset>6</offset>
+  <length>32</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/Range_ESTest.java</file>
+  <line>217</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.Range_ESTest void test12()" />
+  <problem_class id="DuplicatedCode" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Duplicated code fragment</problem_class>
+  <description>Duplicate code: lines 217-220</description>
+  <highlighted_element>char[] charArray0 = new char[1];</highlighted_element>
+  <language>JAVA</language>
+  <offset>6</offset>
+  <length>32</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/Range_ESTest.java</file>
+  <line>258</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.Range_ESTest void test14()" />
+  <problem_class id="DuplicatedCode" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Duplicated code fragment</problem_class>
+  <description>Duplicate code: lines 258-264</description>
+  <highlighted_element>char[] charArray0 = new char[0];</highlighted_element>
+  <language>JAVA</language>
+  <offset>6</offset>
+  <length>32</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/Range_ESTest.java</file>
+  <line>365</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.Range_ESTest void test20()" />
+  <problem_class id="DuplicatedCode" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Duplicated code fragment</problem_class>
+  <description>Duplicate code: lines 365-371</description>
+  <highlighted_element>char[] charArray0 = new char[0];</highlighted_element>
+  <language>JAVA</language>
+  <offset>6</offset>
+  <length>32</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/Range_ESTest.java</file>
+  <line>447</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.Range_ESTest void test25()" />
+  <problem_class id="DuplicatedCode" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Duplicated code fragment</problem_class>
+  <description>Duplicate code: lines 447-450</description>
+  <highlighted_element>char[] charArray0 = new char[1];</highlighted_element>
+  <language>JAVA</language>
+  <offset>6</offset>
+  <length>32</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/Range_ESTest.java</file>
+  <line>608</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.Range_ESTest void test41()" />
+  <problem_class id="DuplicatedCode" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Duplicated code fragment</problem_class>
+  <description>Duplicate code: lines 608-611</description>
+  <highlighted_element>char[] charArray0 = new char[1];</highlighted_element>
+  <language>JAVA</language>
+  <offset>6</offset>
+  <length>32</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/Range_ESTest.java</file>
+  <line>636</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.Range_ESTest void test43()" />
+  <problem_class id="DuplicatedCode" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Duplicated code fragment</problem_class>
+  <description>Duplicate code: lines 636-638</description>
+  <highlighted_element>Comparator&lt;CharBuffer&gt; comparator0 = (Comparator&lt;CharBuffer&gt;) mock(Comparator.class, new ViolatedAss...</highlighted_element>
+  <language>JAVA</language>
+  <offset>6</offset>
+  <length>117</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/Range_ESTest.java</file>
+  <line>760</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.Range_ESTest void test55()" />
+  <problem_class id="DuplicatedCode" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Duplicated code fragment</problem_class>
+  <description>Duplicate code: lines 760-763</description>
+  <highlighted_element>char[] charArray0 = new char[0];</highlighted_element>
+  <language>JAVA</language>
+  <offset>6</offset>
+  <length>32</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/Range_ESTest.java</file>
+  <line>843</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.Range_ESTest void test63()" />
+  <problem_class id="DuplicatedCode" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Duplicated code fragment</problem_class>
+  <description>Duplicate code: lines 843-847</description>
+  <highlighted_element>char[] charArray0 = new char[0];</highlighted_element>
+  <language>JAVA</language>
+  <offset>6</offset>
+  <length>32</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/Range_ESTest.java</file>
+  <line>854</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.Range_ESTest void test64()" />
+  <problem_class id="DuplicatedCode" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Duplicated code fragment</problem_class>
+  <description>Duplicate code: lines 854-863</description>
+  <highlighted_element>char[] charArray0 = new char[0];</highlighted_element>
+  <language>JAVA</language>
+  <offset>6</offset>
+  <length>32</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/Range_ESTest.java</file>
+  <line>893</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.Range_ESTest void test67()" />
+  <problem_class id="DuplicatedCode" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Duplicated code fragment</problem_class>
+  <description>Duplicate code: lines 893-895</description>
+  <highlighted_element>Comparator&lt;CharBuffer&gt; comparator0 = (Comparator&lt;CharBuffer&gt;) mock(Comparator.class, new ViolatedAss...</highlighted_element>
+  <language>JAVA</language>
+  <offset>6</offset>
+  <length>117</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/Range_ESTest.java</file>
+  <line>941</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.Range_ESTest void test71()" />
+  <problem_class id="DuplicatedCode" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Duplicated code fragment</problem_class>
+  <description>Duplicate code: lines 941-945</description>
+  <highlighted_element>char[] charArray0 = new char[0];</highlighted_element>
+  <language>JAVA</language>
+  <offset>6</offset>
+  <length>32</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/Range_ESTest_scaffolding.java</file>
+  <line>32</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.Range_ESTest_scaffolding void initEvoSuiteFramework()" />
+  <problem_class id="DuplicatedCode" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Duplicated code fragment</problem_class>
+  <description>Duplicate code: lines 32-42</description>
+  <highlighted_element>org.evosuite.runtime.GuiSupport.initialize();</highlighted_element>
+  <language>JAVA</language>
+  <offset>4</offset>
+  <length>46</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/Range_ESTest_scaffolding.java</file>
+  <line>53</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.Range_ESTest_scaffolding void initTestCase()" />
+  <problem_class id="DuplicatedCode" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Duplicated code fragment</problem_class>
+  <description>Duplicate code: lines 53-60</description>
+  <highlighted_element>threadStopper.storeCurrentThreads();</highlighted_element>
+  <language>JAVA</language>
+  <offset>4</offset>
+  <length>36</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/Range_ESTest_scaffolding.java</file>
+  <line>65</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.Range_ESTest_scaffolding void doneWithTestCase()" />
+  <problem_class id="DuplicatedCode" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Duplicated code fragment</problem_class>
+  <description>Duplicate code: lines 65-71</description>
+  <highlighted_element>threadStopper.killAndJoinClientThreads();</highlighted_element>
+  <language>JAVA</language>
+  <offset>4</offset>
+  <length>41</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest_scaffolding.java</file>
+  <line>32</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest_scaffolding void initEvoSuiteFramework()" />
+  <problem_class id="DuplicatedCode" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Duplicated code fragment</problem_class>
+  <description>Duplicate code: lines 32-42</description>
+  <highlighted_element>org.evosuite.runtime.GuiSupport.initialize();</highlighted_element>
+  <language>JAVA</language>
+  <offset>4</offset>
+  <length>46</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest_scaffolding.java</file>
+  <line>53</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest_scaffolding void initTestCase()" />
+  <problem_class id="DuplicatedCode" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Duplicated code fragment</problem_class>
+  <description>Duplicate code: lines 53-60</description>
+  <highlighted_element>threadStopper.storeCurrentThreads();</highlighted_element>
+  <language>JAVA</language>
+  <offset>4</offset>
+  <length>36</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest_scaffolding.java</file>
+  <line>65</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest_scaffolding void doneWithTestCase()" />
+  <problem_class id="DuplicatedCode" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Duplicated code fragment</problem_class>
+  <description>Duplicate code: lines 65-71</description>
+  <highlighted_element>threadStopper.killAndJoinClientThreads();</highlighted_element>
+  <language>JAVA</language>
+  <offset>4</offset>
+  <length>41</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/Validate_ESTest_scaffolding.java</file>
+  <line>32</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.Validate_ESTest_scaffolding void initEvoSuiteFramework()" />
+  <problem_class id="DuplicatedCode" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Duplicated code fragment</problem_class>
+  <description>Duplicate code: lines 32-42</description>
+  <highlighted_element>org.evosuite.runtime.GuiSupport.initialize();</highlighted_element>
+  <language>JAVA</language>
+  <offset>4</offset>
+  <length>46</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/Validate_ESTest_scaffolding.java</file>
+  <line>53</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.Validate_ESTest_scaffolding void initTestCase()" />
+  <problem_class id="DuplicatedCode" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Duplicated code fragment</problem_class>
+  <description>Duplicate code: lines 53-60</description>
+  <highlighted_element>threadStopper.storeCurrentThreads();</highlighted_element>
+  <language>JAVA</language>
+  <offset>4</offset>
+  <length>36</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/Validate_ESTest_scaffolding.java</file>
+  <line>65</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.Validate_ESTest_scaffolding void doneWithTestCase()" />
+  <problem_class id="DuplicatedCode" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Duplicated code fragment</problem_class>
+  <description>Duplicate code: lines 65-71</description>
+  <highlighted_element>threadStopper.killAndJoinClientThreads();</highlighted_element>
+  <language>JAVA</language>
+  <offset>4</offset>
+  <length>41</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/math/Fraction_ESTest_scaffolding.java</file>
+  <line>28</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3.math</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.math.Fraction_ESTest_scaffolding void initEvoSuiteFramework()" />
+  <problem_class id="DuplicatedCode" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Duplicated code fragment</problem_class>
+  <description>Duplicate code: lines 28-37</description>
+  <highlighted_element>org.evosuite.runtime.GuiSupport.initialize();</highlighted_element>
+  <language>JAVA</language>
+  <offset>4</offset>
+  <length>46</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/math/Fraction_ESTest_scaffolding.java</file>
+  <line>53</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3.math</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.math.Fraction_ESTest_scaffolding void doneWithTestCase()" />
+  <problem_class id="DuplicatedCode" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Duplicated code fragment</problem_class>
+  <description>Duplicate code: lines 53-59</description>
+  <highlighted_element>threadStopper.killAndJoinClientThreads();</highlighted_element>
+  <language>JAVA</language>
+  <offset>4</offset>
+  <length>41</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/math/NumberUtils_ESTest_scaffolding.java</file>
+  <line>31</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3.math</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.math.NumberUtils_ESTest_scaffolding void initEvoSuiteFramework()" />
+  <problem_class id="DuplicatedCode" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Duplicated code fragment</problem_class>
+  <description>Duplicate code: lines 31-40</description>
+  <highlighted_element>org.evosuite.runtime.GuiSupport.initialize();</highlighted_element>
+  <language>JAVA</language>
+  <offset>4</offset>
+  <length>46</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/math/NumberUtils_ESTest_scaffolding.java</file>
+  <line>51</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3.math</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.math.NumberUtils_ESTest_scaffolding void initTestCase()" />
+  <problem_class id="DuplicatedCode" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Duplicated code fragment</problem_class>
+  <description>Duplicate code: lines 51-58</description>
+  <highlighted_element>threadStopper.storeCurrentThreads();</highlighted_element>
+  <language>JAVA</language>
+  <offset>4</offset>
+  <length>36</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/math/NumberUtils_ESTest_scaffolding.java</file>
+  <line>63</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3.math</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.math.NumberUtils_ESTest_scaffolding void doneWithTestCase()" />
+  <problem_class id="DuplicatedCode" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Duplicated code fragment</problem_class>
+  <description>Duplicate code: lines 63-69</description>
+  <highlighted_element>threadStopper.killAndJoinClientThreads();</highlighted_element>
+  <language>JAVA</language>
+  <offset>4</offset>
+  <length>41</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/text/StrBuilder_ESTest_scaffolding.java</file>
+  <line>32</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3.text</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.text.StrBuilder_ESTest_scaffolding void initEvoSuiteFramework()" />
+  <problem_class id="DuplicatedCode" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Duplicated code fragment</problem_class>
+  <description>Duplicate code: lines 32-42</description>
+  <highlighted_element>org.evosuite.runtime.GuiSupport.initialize();</highlighted_element>
+  <language>JAVA</language>
+  <offset>4</offset>
+  <length>46</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/text/StrBuilder_ESTest_scaffolding.java</file>
+  <line>53</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3.text</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.text.StrBuilder_ESTest_scaffolding void initTestCase()" />
+  <problem_class id="DuplicatedCode" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Duplicated code fragment</problem_class>
+  <description>Duplicate code: lines 53-60</description>
+  <highlighted_element>threadStopper.storeCurrentThreads();</highlighted_element>
+  <language>JAVA</language>
+  <offset>4</offset>
+  <length>36</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/text/StrBuilder_ESTest_scaffolding.java</file>
+  <line>65</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3.text</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.text.StrBuilder_ESTest_scaffolding void doneWithTestCase()" />
+  <problem_class id="DuplicatedCode" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Duplicated code fragment</problem_class>
+  <description>Duplicate code: lines 65-71</description>
+  <highlighted_element>threadStopper.killAndJoinClientThreads();</highlighted_element>
+  <language>JAVA</language>
+  <offset>4</offset>
+  <length>41</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/text/StrBuilder_ESTest_scaffolding.java</file>
+  <line>76</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3.text</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.text.StrBuilder_ESTest_scaffolding void setSystemProperties()" />
+  <problem_class id="DuplicatedCode" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Duplicated code fragment</problem_class>
+  <description>Duplicate code: lines 76-84</description>
+  <highlighted_element>java.lang.System.setProperties((java.util.Properties) defaultProperties.clone());</highlighted_element>
+  <language>JAVA</language>
+  <offset>4</offset>
+  <length>82</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/time/DateUtils_ESTest_scaffolding.java</file>
+  <line>31</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3.time</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.time.DateUtils_ESTest_scaffolding void initEvoSuiteFramework()" />
+  <problem_class id="DuplicatedCode" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Duplicated code fragment</problem_class>
+  <description>Duplicate code: lines 31-40</description>
+  <highlighted_element>org.evosuite.runtime.GuiSupport.initialize();</highlighted_element>
+  <language>JAVA</language>
+  <offset>4</offset>
+  <length>46</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/time/DateUtils_ESTest_scaffolding.java</file>
+  <line>51</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3.time</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.time.DateUtils_ESTest_scaffolding void initTestCase()" />
+  <problem_class id="DuplicatedCode" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Duplicated code fragment</problem_class>
+  <description>Duplicate code: lines 51-58</description>
+  <highlighted_element>threadStopper.storeCurrentThreads();</highlighted_element>
+  <language>JAVA</language>
+  <offset>4</offset>
+  <length>36</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/time/DateUtils_ESTest_scaffolding.java</file>
+  <line>63</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3.time</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.time.DateUtils_ESTest_scaffolding void doneWithTestCase()" />
+  <problem_class id="DuplicatedCode" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Duplicated code fragment</problem_class>
+  <description>Duplicate code: lines 63-69</description>
+  <highlighted_element>threadStopper.killAndJoinClientThreads();</highlighted_element>
+  <language>JAVA</language>
+  <offset>4</offset>
+  <length>41</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/time/FastDateFormat_ESTest_scaffolding.java</file>
+  <line>32</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3.time</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.time.FastDateFormat_ESTest_scaffolding void initEvoSuiteFramework()" />
+  <problem_class id="DuplicatedCode" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Duplicated code fragment</problem_class>
+  <description>Duplicate code: lines 32-42</description>
+  <highlighted_element>org.evosuite.runtime.GuiSupport.initialize();</highlighted_element>
+  <language>JAVA</language>
+  <offset>4</offset>
+  <length>46</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/time/FastDateFormat_ESTest_scaffolding.java</file>
+  <line>53</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3.time</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.time.FastDateFormat_ESTest_scaffolding void initTestCase()" />
+  <problem_class id="DuplicatedCode" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Duplicated code fragment</problem_class>
+  <description>Duplicate code: lines 53-60</description>
+  <highlighted_element>threadStopper.storeCurrentThreads();</highlighted_element>
+  <language>JAVA</language>
+  <offset>4</offset>
+  <length>36</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/time/FastDateFormat_ESTest_scaffolding.java</file>
+  <line>65</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3.time</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.time.FastDateFormat_ESTest_scaffolding void doneWithTestCase()" />
+  <problem_class id="DuplicatedCode" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Duplicated code fragment</problem_class>
+  <description>Duplicate code: lines 65-71</description>
+  <highlighted_element>threadStopper.killAndJoinClientThreads();</highlighted_element>
+  <language>JAVA</language>
+  <offset>4</offset>
+  <length>41</length>
+</problem>
+</problems>

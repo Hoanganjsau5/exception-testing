@@ -1,0 +1,249 @@
+<problems>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ClassUtils_ESTest.java</file>
+  <line>24</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.ClassUtils_ESTest void test000()" />
+  <problem_class id="UNCHECKED_WARNING" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Unchecked warning</problem_class>
+  <description>Unchecked cast: 'java.lang.Object' to 'java.lang.Class&lt;java.lang.Character&gt;[]'</description>
+  <highlighted_element>(Class&lt;Character&gt;[]) Array.newInstance(Class.class, 4)</highlighted_element>
+  <language>JAVA</language>
+  <offset>39</offset>
+  <length>54</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ClassUtils_ESTest.java</file>
+  <line>28</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.ClassUtils_ESTest void test000()" />
+  <problem_class id="UNCHECKED_WARNING" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Unchecked warning</problem_class>
+  <description>Unchecked cast: 'java.lang.Object' to 'java.lang.Class&lt;java.lang.String&gt;[]'</description>
+  <highlighted_element>(Class&lt;String&gt;[]) Array.newInstance(Class.class, 4)</highlighted_element>
+  <language>JAVA</language>
+  <offset>36</offset>
+  <length>51</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ClassUtils_ESTest.java</file>
+  <line>56</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.ClassUtils_ESTest void test004()" />
+  <problem_class id="UNCHECKED_WARNING" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Unchecked warning</problem_class>
+  <description>Unchecked cast: 'java.lang.Object' to 'java.lang.Class&lt;java.lang.Object&gt;[]'</description>
+  <highlighted_element>(Class&lt;Object&gt;[]) Array.newInstance(Class.class, 0)</highlighted_element>
+  <language>JAVA</language>
+  <offset>36</offset>
+  <length>51</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ClassUtils_ESTest.java</file>
+  <line>57</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.ClassUtils_ESTest void test004()" />
+  <problem_class id="UNCHECKED_WARNING" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Unchecked warning</problem_class>
+  <description>Unchecked cast: 'java.lang.Object' to 'java.lang.Class&lt;java.lang.Object&gt;[]'</description>
+  <highlighted_element>(Class&lt;Object&gt;[]) Array.newInstance(Class.class, 5)</highlighted_element>
+  <language>JAVA</language>
+  <offset>36</offset>
+  <length>51</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ClassUtils_ESTest.java</file>
+  <line>209</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.ClassUtils_ESTest void test026()" />
+  <problem_class id="UNCHECKED_WARNING" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Unchecked warning</problem_class>
+  <description>Unchecked cast: 'java.lang.Object' to 'java.lang.Class&lt;java.lang.Object&gt;[]'</description>
+  <highlighted_element>(Class&lt;Object&gt;[]) Array.newInstance(Class.class, 0)</highlighted_element>
+  <language>JAVA</language>
+  <offset>36</offset>
+  <length>51</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ClassUtils_ESTest.java</file>
+  <line>323</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.ClassUtils_ESTest void test035()" />
+  <problem_class id="UNCHECKED_WARNING" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Unchecked warning</problem_class>
+  <description>Unchecked cast: 'java.lang.Object' to 'java.lang.Class&lt;java.lang.Object&gt;[]'</description>
+  <highlighted_element>(Class&lt;Object&gt;[]) Array.newInstance(Class.class, 4)</highlighted_element>
+  <language>JAVA</language>
+  <offset>36</offset>
+  <length>51</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ClassUtils_ESTest.java</file>
+  <line>562</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.ClassUtils_ESTest void test069()" />
+  <problem_class id="UNCHECKED_WARNING" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Unchecked warning</problem_class>
+  <description>Unchecked cast: 'java.lang.Object' to 'java.lang.Class&lt;java.lang.Character&gt;[]'</description>
+  <highlighted_element>(Class&lt;Character&gt;[]) Array.newInstance(Class.class, 7)</highlighted_element>
+  <language>JAVA</language>
+  <offset>39</offset>
+  <length>54</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ClassUtils_ESTest.java</file>
+  <line>615</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.ClassUtils_ESTest void test076()" />
+  <problem_class id="UNCHECKED_WARNING" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Unchecked warning</problem_class>
+  <description>Unchecked cast: 'java.lang.Object' to 'java.lang.Class&lt;java.lang.String&gt;[]'</description>
+  <highlighted_element>(Class&lt;String&gt;[]) Array.newInstance(Class.class, 0)</highlighted_element>
+  <language>JAVA</language>
+  <offset>36</offset>
+  <length>51</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ClassUtils_ESTest.java</file>
+  <line>628</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.ClassUtils_ESTest void test078()" />
+  <problem_class id="UNCHECKED_WARNING" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Unchecked warning</problem_class>
+  <description>Unchecked cast: 'java.lang.Object' to 'java.lang.Class&lt;java.lang.String&gt;[]'</description>
+  <highlighted_element>(Class&lt;String&gt;[]) Array.newInstance(Class.class, 0)</highlighted_element>
+  <language>JAVA</language>
+  <offset>36</offset>
+  <length>51</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ClassUtils_ESTest.java</file>
+  <line>641</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.ClassUtils_ESTest void test080()" />
+  <problem_class id="UNCHECKED_WARNING" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Unchecked warning</problem_class>
+  <description>Unchecked cast: 'java.lang.Object' to 'java.lang.Class&lt;java.lang.Character&gt;[]'</description>
+  <highlighted_element>(Class&lt;Character&gt;[]) Array.newInstance(Class.class, 4)</highlighted_element>
+  <language>JAVA</language>
+  <offset>39</offset>
+  <length>54</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ClassUtils_ESTest.java</file>
+  <line>672</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.ClassUtils_ESTest void test084()" />
+  <problem_class id="UNCHECKED_WARNING" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Unchecked warning</problem_class>
+  <description>Unchecked cast: 'java.lang.Object' to 'java.lang.Class&lt;java.lang.Character&gt;[]'</description>
+  <highlighted_element>(Class&lt;Character&gt;[]) Array.newInstance(Class.class, 4)</highlighted_element>
+  <language>JAVA</language>
+  <offset>39</offset>
+  <length>54</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ClassUtils_ESTest.java</file>
+  <line>712</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.ClassUtils_ESTest void test089()" />
+  <problem_class id="UNCHECKED_WARNING" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Unchecked warning</problem_class>
+  <description>Unchecked cast: 'java.lang.Object' to 'java.lang.Class&lt;java.lang.Character&gt;[]'</description>
+  <highlighted_element>(Class&lt;Character&gt;[]) Array.newInstance(Class.class, 4)</highlighted_element>
+  <language>JAVA</language>
+  <offset>39</offset>
+  <length>54</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ClassUtils_ESTest.java</file>
+  <line>721</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.ClassUtils_ESTest void test090()" />
+  <problem_class id="UNCHECKED_WARNING" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Unchecked warning</problem_class>
+  <description>Unchecked cast: 'java.lang.Object' to 'java.lang.Class&lt;java.lang.String&gt;[]'</description>
+  <highlighted_element>(Class&lt;String&gt;[]) Array.newInstance(Class.class, 1)</highlighted_element>
+  <language>JAVA</language>
+  <offset>36</offset>
+  <length>51</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ClassUtils_ESTest.java</file>
+  <line>820</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.ClassUtils_ESTest void test104()" />
+  <problem_class id="UNCHECKED_WARNING" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Unchecked warning</problem_class>
+  <description>Unchecked cast: 'java.lang.Object' to 'java.lang.Class&lt;java.lang.Object&gt;[]'</description>
+  <highlighted_element>(Class&lt;Object&gt;[]) Array.newInstance(Class.class, 4)</highlighted_element>
+  <language>JAVA</language>
+  <offset>36</offset>
+  <length>51</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ObjectUtils_ESTest.java</file>
+  <line>112</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.ObjectUtils_ESTest void test09()" />
+  <problem_class id="UNCHECKED_WARNING" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Unchecked warning</problem_class>
+  <description>Unchecked cast: 'java.lang.Object' to 'java.util.TreeMap&lt;java.lang.Object,java.util.ArrayDeque&lt;java.lang.Integer&gt;&gt;[]'</description>
+  <highlighted_element>(TreeMap&lt;Object, ArrayDeque&lt;Integer&gt;&gt;[]) Array.newInstance(TreeMap.class, 4)</highlighted_element>
+  <language>JAVA</language>
+  <offset>61</offset>
+  <length>76</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ObjectUtils_ESTest.java</file>
+  <line>498</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.ObjectUtils_ESTest void test53()" />
+  <problem_class id="UNCHECKED_WARNING" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Unchecked warning</problem_class>
+  <description>Unchecked cast: 'java.lang.Object' to 'java.util.TreeMap&lt;java.lang.Object,java.util.ArrayDeque&lt;java.lang.Integer&gt;&gt;[]'</description>
+  <highlighted_element>(TreeMap&lt;Object, ArrayDeque&lt;Integer&gt;&gt;[]) Array.newInstance(TreeMap.class, 11)</highlighted_element>
+  <language>JAVA</language>
+  <offset>61</offset>
+  <length>77</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ObjectUtils_ESTest.java</file>
+  <line>507</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.ObjectUtils_ESTest void test54()" />
+  <problem_class id="UNCHECKED_WARNING" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Unchecked warning</problem_class>
+  <description>Unchecked cast: 'java.lang.Object' to 'java.util.TreeMap&lt;java.lang.Object,java.util.ArrayDeque&lt;java.lang.Integer&gt;&gt;[]'</description>
+  <highlighted_element>(TreeMap&lt;Object, ArrayDeque&lt;Integer&gt;&gt;[]) Array.newInstance(TreeMap.class, 2)</highlighted_element>
+  <language>JAVA</language>
+  <offset>61</offset>
+  <length>76</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ObjectUtils_ESTest.java</file>
+  <line>841</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.ObjectUtils_ESTest void test95()" />
+  <problem_class id="UNCHECKED_WARNING" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Unchecked warning</problem_class>
+  <description>Unchecked cast: 'java.lang.Object' to 'java.lang.Comparable&lt;java.lang.Object&gt;[]'</description>
+  <highlighted_element>(Comparable&lt;Object&gt;[]) Array.newInstance(Comparable.class, 0)</highlighted_element>
+  <language>JAVA</language>
+  <offset>46</offset>
+  <length>61</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/Validate_ESTest.java</file>
+  <line>275</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.Validate_ESTest void test019()" />
+  <problem_class id="UNCHECKED_WARNING" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Unchecked warning</problem_class>
+  <description>Unchecked cast: 'java.lang.Object' to 'java.util.HashMap&lt;java.nio.CharBuffer,java.nio.CharBuffer&gt;[]'</description>
+  <highlighted_element>(HashMap&lt;CharBuffer, CharBuffer&gt;[]) Array.newInstance(HashMap.class, 1)</highlighted_element>
+  <language>JAVA</language>
+  <offset>56</offset>
+  <length>71</length>
+</problem>
+</problems>

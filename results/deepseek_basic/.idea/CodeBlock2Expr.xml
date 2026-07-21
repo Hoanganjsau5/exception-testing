@@ -1,0 +1,821 @@
+<problems>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_basic/AbbreviateTest.java</file>
+  <line>19</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="AbbreviateTest void testAbbreviateMaxWidthLessThan4()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>70</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_basic/AbbreviateTest.java</file>
+  <line>56</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="AbbreviateTest void testAbbreviateWithNegativeOffset()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>70</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_basic/CreatenumberTest.java</file>
+  <line>65</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="CreatenumberTest void testCreateNumberNullThrowsException()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>67</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_basic/CreatenumberTest.java</file>
+  <line>72</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="CreatenumberTest void testCreateNumberEmptyStringThrowsException()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>67</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_basic/CreatenumberTest.java</file>
+  <line>79</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="CreatenumberTest void testCreateNumberInvalidStringThrowsException()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>67</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_basic/FractionTest.java</file>
+  <line>44</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="FractionTest void testFractionWithZeroDenominator()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>65</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_basic/GetclassTest.java</file>
+  <line>39</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="GetclassTest void testGetClassWithNullClassName()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>68</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_basic/GetclassTest.java</file>
+  <line>46</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="GetclassTest void testGetClassWithEmptyClassName()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>68</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_basic/GetclassTest.java</file>
+  <line>53</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="GetclassTest void testGetClassWithInvalidClassName()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>68</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_basic/GetinstanceTest.java</file>
+  <line>17</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="GetinstanceTest void testGetInstanceWithNullPattern()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>70</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_basic/GetinstanceTest.java</file>
+  <line>36</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="GetinstanceTest void testGetInstanceWithAllNull()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>70</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_basic/IdentitytostringTest.java</file>
+  <line>27</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="IdentitytostringTest void testIdentityToStringWithNullAppendable()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>66</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_basic/IssamedayTest.java</file>
+  <line>46</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="IssamedayTest void testIsSameDayNullFirstArgument()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>70</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_basic/IssamedayTest.java</file>
+  <line>54</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="IssamedayTest void testIsSameDayNullSecondArgument()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>70</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_basic/IssamedayTest.java</file>
+  <line>61</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="IssamedayTest void testIsSameDayBothNull()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>70</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_basic/MinTest.java</file>
+  <line>51</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="MinTest void testMinWithNullArray()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>70</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_basic/MinTest.java</file>
+  <line>58</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="MinTest void testMinWithEmptyArray()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>70</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_basic/NotnullTest.java</file>
+  <line>14</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="NotnullTest void testNotNullWithNullObject()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>99</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_basic/NotnullTest.java</file>
+  <line>22</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="NotnullTest void testNotNullWithNullObjectAndNoValues()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>99</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_basic/NotnullTest.java</file>
+  <line>30</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="NotnullTest void testNotNullWithMultipleValues()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>99</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_basic/ParsedateTest.java</file>
+  <line>37</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="ParsedateTest void testParseDateThrowsParseExceptionForInvalidDate()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>60</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_basic/ParsedateTest.java</file>
+  <line>45</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="ParsedateTest void testParseDateThrowsParseExceptionForNullString()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>60</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_basic/ParsedateTest.java</file>
+  <line>53</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="ParsedateTest void testParseDateThrowsParseExceptionForNullPatterns()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>60</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_basic/ParsedateTest.java</file>
+  <line>62</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="ParsedateTest void testParseDateWithEmptyPatterns()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>60</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_basic/RangeTest.java</file>
+  <line>20</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="RangeTest void testRangeWithComparatorNullThrowsException()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>66</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_basic/SetlengthTest.java</file>
+  <line>45</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="SetlengthTest void testSetLengthWithNegativeValue()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>77</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_contextual/AbbreviateTest.java</file>
+  <line>9</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="AbbreviateTest void testAbbreviateWithMaxWidthLessThan7ThrowsException()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>70</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_contextual/CharatTest.java</file>
+  <line>19</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="CharatTest void testCharAtNegativeIndex()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>77</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_contextual/CharatTest.java</file>
+  <line>27</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="CharatTest void testCharAtIndexEqualToSize()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>77</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_contextual/CharatTest.java</file>
+  <line>35</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="CharatTest void testCharAtIndexGreaterThanSize()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>77</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_contextual/CharatTest.java</file>
+  <line>43</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="CharatTest void testCharAtEmptyBuilder()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>77</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_contextual/Const_byteTest.java</file>
+  <line>32</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="Const_byteTest void testConstByteThrowsExceptionForValueBelowMin()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>70</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_contextual/Const_byteTest.java</file>
+  <line>39</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="Const_byteTest void testConstByteThrowsExceptionForValueAboveMax()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>70</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_contextual/CreatenumberTest.java</file>
+  <line>16</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="CreatenumberTest void testCreateNumberWithNull()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>67</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_contextual/CreatenumberTest.java</file>
+  <line>23</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="CreatenumberTest void testCreateNumberWithEmptyString()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>67</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_contextual/FractionTest.java</file>
+  <line>8</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="FractionTest void testConstructorWithDenominatorZero()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>65</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_contextual/GetclassTest.java</file>
+  <line>14</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="GetclassTest void testGetClassInvalid()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>68</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_contextual/GetclassTest.java</file>
+  <line>21</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="GetclassTest void testGetClassNull()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>68</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_contextual/GetinstanceTest.java</file>
+  <line>17</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="GetinstanceTest void testGetInstanceWithNullPattern()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>66</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_contextual/GetinstanceTest.java</file>
+  <line>24</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="GetinstanceTest void testGetInstanceWithNullTimeZone()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>66</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_contextual/GetinstanceTest.java</file>
+  <line>31</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="GetinstanceTest void testGetInstanceWithNullLocale()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>66</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_contextual/GetinstanceTest.java</file>
+  <line>38</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="GetinstanceTest void testGetInstanceWithAllNullParameters()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>66</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_contextual/IdentitytostringTest.java</file>
+  <line>16</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="IdentitytostringTest void testIdentityToStringWithNullObject()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>66</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_contextual/IdentitytostringTest.java</file>
+  <line>23</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="IdentitytostringTest void testIdentityToStringWithNullAppendable()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>66</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_contextual/IssamedayTest.java</file>
+  <line>11</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="IssamedayTest void testIsSameDayWithNullFirstArgument()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>70</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_contextual/IssamedayTest.java</file>
+  <line>18</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="IssamedayTest void testIsSameDayWithNullSecondArgument()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>70</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_contextual/IssamedayTest.java</file>
+  <line>25</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="IssamedayTest void testIsSameDayWithBothNull()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>70</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_contextual/IstrueTest.java</file>
+  <line>13</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="IstrueTest void testIsTrueWithFalseExpression()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>107</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_contextual/IstrueTest.java</file>
+  <line>21</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="IstrueTest void testIsTrueWithFalseExpressionAndNoValues()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>107</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_contextual/IstrueTest.java</file>
+  <line>29</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="IstrueTest void testIsTrueWithFalseExpressionAndMultipleValues()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>107</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_contextual/IstrueTest.java</file>
+  <line>37</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="IstrueTest void testIsTrueWithNullMessage()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>70</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_contextual/MinTest.java</file>
+  <line>8</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="MinTest void testMinWithNullArray()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>70</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_contextual/MinTest.java</file>
+  <line>15</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="MinTest void testMinWithEmptyArray()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>70</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_contextual/NotnullTest.java</file>
+  <line>13</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="NotnullTest void testNotNullWithNullObject()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>99</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_contextual/NotnullTest.java</file>
+  <line>21</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="NotnullTest void testNotNullWithNullObjectAndFormattedMessage()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>99</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_contextual/NotnullTest.java</file>
+  <line>29</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="NotnullTest void testNotNullWithNullObjectAndMultipleValues()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>99</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_contextual/ParsedateTest.java</file>
+  <line>32</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="ParsedateTest void testParseDateThrowsExceptionForInvalidPattern()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>60</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_contextual/ParsedateTest.java</file>
+  <line>39</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="ParsedateTest void testParseDateThrowsExceptionForNullString()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>60</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_contextual/ParsedateTest.java</file>
+  <line>46</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="ParsedateTest void testParseDateThrowsExceptionForEmptyPatterns()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>60</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_contextual/RangeTest.java</file>
+  <line>34</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="RangeTest void testBetweenWithNullElement1()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>70</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_contextual/RangeTest.java</file>
+  <line>42</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="RangeTest void testBetweenWithNullElement2()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>70</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_contextual/RangeTest.java</file>
+  <line>50</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="RangeTest void testBetweenWithBothNullElements()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>70</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_contextual/SetlengthTest.java</file>
+  <line>9</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="method" FQNAME="SetlengthTest void testSetLengthThrowsExceptionForNegativeLength()" />
+  <problem_class id="CodeBlock2Expr" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Statement lambda can be replaced with expression lambda</problem_class>
+  <description>Statement lambda can be replaced with expression lambda</description>
+  <highlighted_element>{</highlighted_element>
+  <language>JAVA</language>
+  <offset>77</offset>
+  <length>1</length>
+</problem>
+</problems>

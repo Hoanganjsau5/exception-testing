@@ -1,0 +1,18 @@
+file,smell,total_smells,details
+AbbreviateTest.java,None,0,
+ContainsTest.java,AssertionRoulette: 5,5,AssertionRoulette: 2 asserts in method testContainsWithStringRange; AssertionRoulette: 3 asserts in method testContainsWithSingleElementRange
+RangeTest.java,AssertionRoulette: 7,7,AssertionRoulette: 3 asserts in method testBetweenWithComparator; AssertionRoulette: 2 asserts in method testBetweenWithReversedElements; AssertionRoulette: 2 asserts in method testBetweenWithCustomComparator
+GetinstanceTest.java,None,0,
+SetlengthTest.java,AssertionRoulette: 8,8,AssertionRoulette: 2 asserts in method testSetLengthExtendsLengthWithNullCharacters; AssertionRoulette: 2 asserts in method testSetLengthTruncatesString; AssertionRoulette: 2 asserts in method testSetLengthToSameLength; AssertionRoulette: 2 asserts in method testSetLengthToZero
+MinTest.java,None,0,
+FractionTest.java,AssertionRoulette: 2,2,AssertionRoulette: 2 asserts in method testConstructorWithValidInput
+GetclassTest.java,None,0,
+IdentitytostringTest.java,None,0,
+CharatTest.java,AssertionRoulette: 5,5,AssertionRoulette: 5 asserts in method testCharAtValidIndex
+Const_byteTest.java,None,0,
+ParsedateTest.java,None,0,
+NotnullTest.java,None,0,
+IssamedayTest.java,None,0,
+IstrueTest.java,None,0,
+CreatenumberTest.java,AssertionRoulette: 4,4,AssertionRoulette: 2 asserts in method testCreateNumberWithValidInteger; AssertionRoulette: 2 asserts in method testCreateNumberWithLong
+InvertTest.java,None,0,

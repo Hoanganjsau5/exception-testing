@@ -1,0 +1,119 @@
+<problems>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>17589</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test333()" />
+  <problem_class id="Deprecation" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Deprecated API usage</problem_class>
+  <description>'Locale(java.lang.String, java.lang.String, java.lang.String)' is deprecated since version 19</description>
+  <highlighted_element>Locale</highlighted_element>
+  <language>JAVA</language>
+  <offset>27</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>18163</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test345()" />
+  <problem_class id="Deprecation" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Deprecated API usage</problem_class>
+  <description>'Locale(java.lang.String)' is deprecated since version 19</description>
+  <highlighted_element>Locale</highlighted_element>
+  <language>JAVA</language>
+  <offset>27</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>18874</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test357()" />
+  <problem_class id="Deprecation" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Deprecated API usage</problem_class>
+  <description>'Locale(java.lang.String)' is deprecated since version 19</description>
+  <highlighted_element>Locale</highlighted_element>
+  <language>JAVA</language>
+  <offset>27</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>26068</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test524()" />
+  <problem_class id="Deprecation" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Deprecated API usage</problem_class>
+  <description>'Locale(java.lang.String)' is deprecated since version 19</description>
+  <highlighted_element>Locale</highlighted_element>
+  <language>JAVA</language>
+  <offset>27</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>31989</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test689()" />
+  <problem_class id="Deprecation" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Deprecated API usage</problem_class>
+  <description>'Locale(java.lang.String)' is deprecated since version 19</description>
+  <highlighted_element>Locale</highlighted_element>
+  <language>JAVA</language>
+  <offset>27</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>33650</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test753()" />
+  <problem_class id="Deprecation" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Deprecated API usage</problem_class>
+  <description>'Locale(java.lang.String, java.lang.String)' is deprecated since version 19</description>
+  <highlighted_element>Locale</highlighted_element>
+  <language>JAVA</language>
+  <offset>27</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>33754</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test756()" />
+  <problem_class id="Deprecation" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Deprecated API usage</problem_class>
+  <description>'Locale(java.lang.String)' is deprecated since version 19</description>
+  <highlighted_element>Locale</highlighted_element>
+  <language>JAVA</language>
+  <offset>27</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/time/FastDateFormat_ESTest.java</file>
+  <line>336</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3.time</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.time.FastDateFormat_ESTest void test029()" />
+  <problem_class id="Deprecation" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Deprecated API usage</problem_class>
+  <description>'Locale(java.lang.String, java.lang.String)' is deprecated since version 19</description>
+  <highlighted_element>Locale</highlighted_element>
+  <language>JAVA</language>
+  <offset>27</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/time/FastDateFormat_ESTest.java</file>
+  <line>576</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3.time</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.time.FastDateFormat_ESTest void test052()" />
+  <problem_class id="Deprecation" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Deprecated API usage</problem_class>
+  <description>'Locale(java.lang.String)' is deprecated since version 19</description>
+  <highlighted_element>Locale</highlighted_element>
+  <language>JAVA</language>
+  <offset>27</offset>
+  <length>6</length>
+</problem>
+</problems>

@@ -1,0 +1,32 @@
+{
+  "class": "org.apache.commons.lang3.math.NumberUtils",
+  "methods": [
+    {
+      "method": "createNumber(String str)",
+      "exception_type": "NumberFormatException",
+      "line": 450,
+      "guard_condition": "str == null || str.isEmpty()",
+      "throw_statement": "throw new NumberFormatException(\"A blank string is not a valid number\");",
+      "stack_trace": "NumberUtils.createNumber() -> checks str blank -> throws NumberFormatException",
+      "non_ebt_example": "NumberUtils.createNumber(\"123\") returns 123"
+    },
+    {
+      "method": "min(int[] array)",
+      "exception_type": "IllegalArgumentException",
+      "line": 1080,
+      "guard_condition": "array == null",
+      "throw_statement": "throw new IllegalArgumentException(\"The Array must not be null\");",
+      "stack_trace": "NumberUtils.min() -> checks array null -> throws IllegalArgumentException",
+      "non_ebt_example": "NumberUtils.min(new int[]{1, 2, 3}) returns 1"
+    },
+    {
+      "method": "min(int[] array)",
+      "exception_type": "IllegalArgumentException",
+      "line": 1082,
+      "guard_condition": "array.length == 0",
+      "throw_statement": "throw new IllegalArgumentException(\"Array cannot be empty.\");",
+      "stack_trace": "NumberUtils.min() -> checks array empty -> throws IllegalArgumentException",
+      "non_ebt_example": "NumberUtils.min(new int[]{1, 2, 3}) returns 1"
+    }
+  ]
+}

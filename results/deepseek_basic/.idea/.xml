@@ -1,0 +1,308 @@
+<problems>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_basic/AbbreviateTest.java</file>
+  <line>5</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="class" FQNAME="AbbreviateTest" />
+  <language>JAVA</language>
+  <offset>13</offset>
+  <length>14</length>
+  <highlighted_element>AbbreviateTest</highlighted_element>
+  <problem_class id="" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Class is not instantiated.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_basic/RangeTest.java</file>
+  <line>6</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="class" FQNAME="RangeTest" />
+  <language>JAVA</language>
+  <offset>13</offset>
+  <length>9</length>
+  <highlighted_element>RangeTest</highlighted_element>
+  <problem_class id="" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Class is not instantiated.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_contextual/AbbreviateTest.java</file>
+  <line>5</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="class" FQNAME="AbbreviateTest" />
+  <language>JAVA</language>
+  <offset>13</offset>
+  <length>14</length>
+  <highlighted_element>AbbreviateTest</highlighted_element>
+  <problem_class id="" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Class is not instantiated.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_contextual/RangeTest.java</file>
+  <line>6</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="class" FQNAME="RangeTest" />
+  <language>JAVA</language>
+  <offset>13</offset>
+  <length>9</length>
+  <highlighted_element>RangeTest</highlighted_element>
+  <problem_class id="" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Class is not instantiated.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ClassUtils_ESTest_scaffolding.java</file>
+  <line>21</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="field" FQNAME="org.apache.commons.lang3.ClassUtils_ESTest_scaffolding nfr" />
+  <language>JAVA</language>
+  <offset>64</offset>
+  <length>3</length>
+  <highlighted_element>nfr</highlighted_element>
+  <problem_class id="" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Field has no usages.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ObjectUtils_ESTest_scaffolding.java</file>
+  <line>22</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="field" FQNAME="org.apache.commons.lang3.ObjectUtils_ESTest_scaffolding nfr" />
+  <language>JAVA</language>
+  <offset>64</offset>
+  <length>3</length>
+  <highlighted_element>nfr</highlighted_element>
+  <problem_class id="" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Field has no usages.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/Range_ESTest_scaffolding.java</file>
+  <line>22</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="field" FQNAME="org.apache.commons.lang3.Range_ESTest_scaffolding nfr" />
+  <language>JAVA</language>
+  <offset>64</offset>
+  <length>3</length>
+  <highlighted_element>nfr</highlighted_element>
+  <problem_class id="" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Field has no usages.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest_scaffolding.java</file>
+  <line>22</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="field" FQNAME="org.apache.commons.lang3.StringUtils_ESTest_scaffolding nfr" />
+  <language>JAVA</language>
+  <offset>64</offset>
+  <length>3</length>
+  <highlighted_element>nfr</highlighted_element>
+  <problem_class id="" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Field has no usages.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/Validate_ESTest_scaffolding.java</file>
+  <line>22</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="field" FQNAME="org.apache.commons.lang3.Validate_ESTest_scaffolding nfr" />
+  <language>JAVA</language>
+  <offset>64</offset>
+  <length>3</length>
+  <highlighted_element>nfr</highlighted_element>
+  <problem_class id="" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Field has no usages.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/math/Fraction_ESTest_scaffolding.java</file>
+  <line>20</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3.math</package>
+  <entry_point TYPE="field" FQNAME="org.apache.commons.lang3.math.Fraction_ESTest_scaffolding nfr" />
+  <language>JAVA</language>
+  <offset>64</offset>
+  <length>3</length>
+  <highlighted_element>nfr</highlighted_element>
+  <problem_class id="" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Field has no usages.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/math/NumberUtils_ESTest_scaffolding.java</file>
+  <line>21</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3.math</package>
+  <entry_point TYPE="field" FQNAME="org.apache.commons.lang3.math.NumberUtils_ESTest_scaffolding nfr" />
+  <language>JAVA</language>
+  <offset>64</offset>
+  <length>3</length>
+  <highlighted_element>nfr</highlighted_element>
+  <problem_class id="" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Field has no usages.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/text/StrBuilder_ESTest_scaffolding.java</file>
+  <line>22</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3.text</package>
+  <entry_point TYPE="field" FQNAME="org.apache.commons.lang3.text.StrBuilder_ESTest_scaffolding nfr" />
+  <language>JAVA</language>
+  <offset>64</offset>
+  <length>3</length>
+  <highlighted_element>nfr</highlighted_element>
+  <problem_class id="" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Field has no usages.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/time/DateUtils_ESTest_scaffolding.java</file>
+  <line>21</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3.time</package>
+  <entry_point TYPE="field" FQNAME="org.apache.commons.lang3.time.DateUtils_ESTest_scaffolding nfr" />
+  <language>JAVA</language>
+  <offset>64</offset>
+  <length>3</length>
+  <highlighted_element>nfr</highlighted_element>
+  <problem_class id="" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Field has no usages.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/time/FastDateFormat_ESTest_scaffolding.java</file>
+  <line>22</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3.time</package>
+  <entry_point TYPE="field" FQNAME="org.apache.commons.lang3.time.FastDateFormat_ESTest_scaffolding nfr" />
+  <language>JAVA</language>
+  <offset>64</offset>
+  <length>3</length>
+  <highlighted_element>nfr</highlighted_element>
+  <problem_class id="" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Field has no usages.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_basic/AbbreviateTest.java</file>
+  <line>5</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="class" FQNAME="AbbreviateTest" />
+  <language>JAVA</language>
+  <offset>13</offset>
+  <length>14</length>
+  <highlighted_element>AbbreviateTest</highlighted_element>
+  <problem_class id="" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Class is not instantiated.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_basic/RangeTest.java</file>
+  <line>6</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="class" FQNAME="RangeTest" />
+  <language>JAVA</language>
+  <offset>13</offset>
+  <length>9</length>
+  <highlighted_element>RangeTest</highlighted_element>
+  <problem_class id="" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Class is not instantiated.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_contextual/AbbreviateTest.java</file>
+  <line>5</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="class" FQNAME="AbbreviateTest" />
+  <language>JAVA</language>
+  <offset>13</offset>
+  <length>14</length>
+  <highlighted_element>AbbreviateTest</highlighted_element>
+  <problem_class id="" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Class is not instantiated.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/deepseek_contextual/RangeTest.java</file>
+  <line>6</line>
+  <module>exception-testing</module>
+  <package>&lt;default&gt;</package>
+  <entry_point TYPE="class" FQNAME="RangeTest" />
+  <language>JAVA</language>
+  <offset>13</offset>
+  <length>9</length>
+  <highlighted_element>RangeTest</highlighted_element>
+  <problem_class id="" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Class is not instantiated.</description>
+</problem>
+</problems>

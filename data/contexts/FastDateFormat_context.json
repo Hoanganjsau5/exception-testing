@@ -1,0 +1,32 @@
+{
+  "class": "org.apache.commons.lang3.time.FastDateFormat",
+  "methods": [
+    {
+      "method": "getInstance(String pattern)",
+      "exception_type": "IllegalArgumentException",
+      "line": 116,
+      "guard_condition": "if (pattern is invalid or null)",
+      "throw_statement": "throws IllegalArgumentException if pattern is invalid",
+      "stack_trace": "FastDateFormat.getInstance() -> checks pattern validity -> throws IllegalArgumentException if invalid",
+      "non_ebt_example": "FastDateFormat.getInstance(\"yyyy-MM-dd\") returns FastDateFormat instance"
+    },
+    {
+      "method": "getInstance(String pattern, TimeZone timeZone, Locale locale)",
+      "exception_type": "NullPointerException",
+      "line": 366,
+      "guard_condition": "if (pattern == null || timeZone == null || locale == null)",
+      "throw_statement": "throws NullPointerException if pattern, timeZone, or locale is null",
+      "stack_trace": "FastDateFormat.getInstance() -> checks null parameters -> throws NullPointerException",
+      "non_ebt_example": "FastDateFormat.getInstance(\"yyyy-MM-dd\", TimeZone.getDefault(), Locale.US) returns FastDateFormat instance"
+    },
+    {
+      "method": "parse(String source)",
+      "exception_type": "ParseException",
+      "line": 471,
+      "guard_condition": "if (source cannot be parsed)",
+      "throw_statement": "throws ParseException if source cannot be parsed",
+      "stack_trace": "FastDateFormat.parse() -> parses source -> throws ParseException if format mismatch",
+      "non_ebt_example": "FastDateFormat.getInstance(\"yyyy-MM-dd\").parse(\"2024-01-01\") returns Date"
+    }
+  ]
+}

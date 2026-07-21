@@ -1,0 +1,249 @@
+<problems>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ObjectUtils_ESTest.java</file>
+  <line>90</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.ObjectUtils_ESTest void test06()" />
+  <problem_class id="CachedNumberConstructorCall" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Number constructor call with primitive argument</problem_class>
+  <description>Number constructor call with primitive argument #loc</description>
+  <highlighted_element>Integer</highlighted_element>
+  <language>JAVA</language>
+  <offset>29</offset>
+  <length>7</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ObjectUtils_ESTest.java</file>
+  <line>99</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.ObjectUtils_ESTest void test07()" />
+  <problem_class id="CachedNumberConstructorCall" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Number constructor call with primitive argument</problem_class>
+  <description>Number constructor call with primitive argument #loc</description>
+  <highlighted_element>Integer</highlighted_element>
+  <language>JAVA</language>
+  <offset>29</offset>
+  <length>7</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ObjectUtils_ESTest.java</file>
+  <line>147</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.ObjectUtils_ESTest void test12()" />
+  <problem_class id="CachedNumberConstructorCall" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Number constructor call with primitive argument</problem_class>
+  <description>Number constructor call with primitive argument #loc</description>
+  <highlighted_element>Integer</highlighted_element>
+  <language>JAVA</language>
+  <offset>29</offset>
+  <length>7</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ObjectUtils_ESTest.java</file>
+  <line>154</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.ObjectUtils_ESTest void test13()" />
+  <problem_class id="CachedNumberConstructorCall" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Number constructor call with primitive argument</problem_class>
+  <description>Number constructor call with primitive argument #loc</description>
+  <highlighted_element>Integer</highlighted_element>
+  <language>JAVA</language>
+  <offset>29</offset>
+  <length>7</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ObjectUtils_ESTest.java</file>
+  <line>155</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.ObjectUtils_ESTest void test13()" />
+  <problem_class id="CachedNumberConstructorCall" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Number constructor call with primitive argument</problem_class>
+  <description>Number constructor call with primitive argument #loc</description>
+  <highlighted_element>Integer</highlighted_element>
+  <language>JAVA</language>
+  <offset>29</offset>
+  <length>7</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ObjectUtils_ESTest.java</file>
+  <line>297</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.ObjectUtils_ESTest void test34()" />
+  <problem_class id="CachedNumberConstructorCall" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Number constructor call with primitive argument</problem_class>
+  <description>Number constructor call with primitive argument #loc</description>
+  <highlighted_element>Integer</highlighted_element>
+  <language>JAVA</language>
+  <offset>29</offset>
+  <length>7</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ObjectUtils_ESTest.java</file>
+  <line>362</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.ObjectUtils_ESTest void test38()" />
+  <problem_class id="CachedNumberConstructorCall" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Number constructor call with primitive argument</problem_class>
+  <description>Number constructor call with primitive argument #loc</description>
+  <highlighted_element>Integer</highlighted_element>
+  <language>JAVA</language>
+  <offset>29</offset>
+  <length>7</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ObjectUtils_ESTest.java</file>
+  <line>369</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.ObjectUtils_ESTest void test39()" />
+  <problem_class id="CachedNumberConstructorCall" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Number constructor call with primitive argument</problem_class>
+  <description>Number constructor call with primitive argument #loc</description>
+  <highlighted_element>Integer</highlighted_element>
+  <language>JAVA</language>
+  <offset>29</offset>
+  <length>7</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ObjectUtils_ESTest.java</file>
+  <line>376</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.ObjectUtils_ESTest void test40()" />
+  <problem_class id="CachedNumberConstructorCall" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Number constructor call with primitive argument</problem_class>
+  <description>Number constructor call with primitive argument #loc</description>
+  <highlighted_element>Integer</highlighted_element>
+  <language>JAVA</language>
+  <offset>29</offset>
+  <length>7</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ObjectUtils_ESTest.java</file>
+  <line>383</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.ObjectUtils_ESTest void test41()" />
+  <problem_class id="CachedNumberConstructorCall" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Number constructor call with primitive argument</problem_class>
+  <description>Number constructor call with primitive argument #loc</description>
+  <highlighted_element>Integer</highlighted_element>
+  <language>JAVA</language>
+  <offset>29</offset>
+  <length>7</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ObjectUtils_ESTest.java</file>
+  <line>485</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.ObjectUtils_ESTest void test51()" />
+  <problem_class id="CachedNumberConstructorCall" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Number constructor call with primitive argument</problem_class>
+  <description>Number constructor call with primitive argument #loc</description>
+  <highlighted_element>Integer</highlighted_element>
+  <language>JAVA</language>
+  <offset>29</offset>
+  <length>7</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ObjectUtils_ESTest.java</file>
+  <line>523</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.ObjectUtils_ESTest void test56()" />
+  <problem_class id="CachedNumberConstructorCall" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Number constructor call with primitive argument</problem_class>
+  <description>Number constructor call with primitive argument #loc</description>
+  <highlighted_element>Integer</highlighted_element>
+  <language>JAVA</language>
+  <offset>29</offset>
+  <length>7</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ObjectUtils_ESTest.java</file>
+  <line>524</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.ObjectUtils_ESTest void test56()" />
+  <problem_class id="CachedNumberConstructorCall" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Number constructor call with primitive argument</problem_class>
+  <description>Number constructor call with primitive argument #loc</description>
+  <highlighted_element>Integer</highlighted_element>
+  <language>JAVA</language>
+  <offset>29</offset>
+  <length>7</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ObjectUtils_ESTest.java</file>
+  <line>531</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.ObjectUtils_ESTest void test57()" />
+  <problem_class id="CachedNumberConstructorCall" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Number constructor call with primitive argument</problem_class>
+  <description>Number constructor call with primitive argument #loc</description>
+  <highlighted_element>Integer</highlighted_element>
+  <language>JAVA</language>
+  <offset>29</offset>
+  <length>7</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ObjectUtils_ESTest.java</file>
+  <line>681</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.ObjectUtils_ESTest void test74()" />
+  <problem_class id="CachedNumberConstructorCall" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Number constructor call with primitive argument</problem_class>
+  <description>Number constructor call with primitive argument #loc</description>
+  <highlighted_element>Integer</highlighted_element>
+  <language>JAVA</language>
+  <offset>29</offset>
+  <length>7</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ObjectUtils_ESTest.java</file>
+  <line>710</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.ObjectUtils_ESTest void test78()" />
+  <problem_class id="CachedNumberConstructorCall" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Number constructor call with primitive argument</problem_class>
+  <description>Number constructor call with primitive argument #loc</description>
+  <highlighted_element>Integer</highlighted_element>
+  <language>JAVA</language>
+  <offset>29</offset>
+  <length>7</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ObjectUtils_ESTest.java</file>
+  <line>717</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.ObjectUtils_ESTest void test79()" />
+  <problem_class id="CachedNumberConstructorCall" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Number constructor call with primitive argument</problem_class>
+  <description>Number constructor call with primitive argument #loc</description>
+  <highlighted_element>Integer</highlighted_element>
+  <language>JAVA</language>
+  <offset>29</offset>
+  <length>7</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ObjectUtils_ESTest.java</file>
+  <line>753</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.ObjectUtils_ESTest void test84()" />
+  <problem_class id="CachedNumberConstructorCall" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Number constructor call with primitive argument</problem_class>
+  <description>Number constructor call with primitive argument #loc</description>
+  <highlighted_element>Integer</highlighted_element>
+  <language>JAVA</language>
+  <offset>29</offset>
+  <length>7</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ObjectUtils_ESTest.java</file>
+  <line>863</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.ObjectUtils_ESTest void test97()" />
+  <problem_class id="CachedNumberConstructorCall" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Number constructor call with primitive argument</problem_class>
+  <description>Number constructor call with primitive argument #loc</description>
+  <highlighted_element>Integer</highlighted_element>
+  <language>JAVA</language>
+  <offset>29</offset>
+  <length>7</length>
+</problem>
+</problems>

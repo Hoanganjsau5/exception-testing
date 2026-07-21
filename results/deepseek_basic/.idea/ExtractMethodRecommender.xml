@@ -1,0 +1,15 @@
+<problems>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/Validate_ESTest.java</file>
+  <line>1380</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.Validate_ESTest void test091()" />
+  <problem_class id="ExtractMethodRecommender" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Method can be extracted</problem_class>
+  <description>It's possible to extract method returning 'sQLNonTransientConnectionException0' from a long surrounding method</description>
+  <highlighted_element>SQLTransientConnectionException sQLTransientConnectionException0 = new SQLTransientConnectionExcepti...</highlighted_element>
+  <language>JAVA</language>
+  <offset>6</offset>
+  <length>121</length>
+</problem>
+</problems>

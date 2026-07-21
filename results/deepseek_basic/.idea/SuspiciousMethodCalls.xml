@@ -1,0 +1,15 @@
+<problems>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>4941</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test091()" />
+  <problem_class id="SuspiciousMethodCalls" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Suspicious collection method call</problem_class>
+  <description>'TreeSet&lt;Category&gt;' may not contain objects of type 'Object'</description>
+  <highlighted_element>arrayDeque1</highlighted_element>
+  <language>JAVA</language>
+  <offset>44</offset>
+  <length>11</length>
+</problem>
+</problems>

@@ -1,0 +1,91 @@
+<root>
+<duplicate cost="1" hash="0">
+  <fragment file="file://$PROJECT_DIR$/results/deepseek_basic/ParsedateTest.java" line="13" start="413" end="753" />
+  <fragment file="file://$PROJECT_DIR$/results/deepseek_basic/ParsedateTest.java" line="25" start="955" end="1295" />
+  <fragment file="file://$PROJECT_DIR$/results/deepseek_basic/ParsedateTest.java" line="71" start="2576" end="2916" />
+</duplicate>
+<duplicate cost="1" hash="0">
+  <fragment file="file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ClassUtils_ESTest_scaffolding.java" line="31" start="1153" end="1784" />
+  <fragment file="file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ObjectUtils_ESTest_scaffolding.java" line="32" start="1212" end="1843" />
+  <fragment file="file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/Range_ESTest_scaffolding.java" line="32" start="1200" end="1831" />
+  <fragment file="file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest_scaffolding.java" line="32" start="1212" end="1843" />
+  <fragment file="file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/Validate_ESTest_scaffolding.java" line="32" start="1206" end="1837" />
+  <fragment file="file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/math/Fraction_ESTest_scaffolding.java" line="28" start="999" end="1630" />
+  <fragment file="file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/math/NumberUtils_ESTest_scaffolding.java" line="31" start="1165" end="1796" />
+  <fragment file="file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/text/StrBuilder_ESTest_scaffolding.java" line="32" start="1220" end="1851" />
+  <fragment file="file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/time/DateUtils_ESTest_scaffolding.java" line="31" start="1161" end="1792" />
+  <fragment file="file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/time/FastDateFormat_ESTest_scaffolding.java" line="32" start="1228" end="1859" />
+</duplicate>
+<duplicate cost="1" hash="0">
+  <fragment file="file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ClassUtils_ESTest_scaffolding.java" line="51" start="2036" end="2464" />
+  <fragment file="file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ObjectUtils_ESTest_scaffolding.java" line="53" start="2181" end="2609" />
+  <fragment file="file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/Range_ESTest_scaffolding.java" line="53" start="2169" end="2597" />
+  <fragment file="file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest_scaffolding.java" line="53" start="2181" end="2609" />
+  <fragment file="file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/Validate_ESTest_scaffolding.java" line="53" start="2175" end="2603" />
+  <fragment file="file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/math/NumberUtils_ESTest_scaffolding.java" line="51" start="2048" end="2476" />
+  <fragment file="file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/text/StrBuilder_ESTest_scaffolding.java" line="53" start="2189" end="2617" />
+  <fragment file="file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/time/DateUtils_ESTest_scaffolding.java" line="51" start="2044" end="2472" />
+  <fragment file="file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/time/FastDateFormat_ESTest_scaffolding.java" line="53" start="2197" end="2625" />
+</duplicate>
+<duplicate cost="1" hash="0">
+  <fragment file="file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ClassUtils_ESTest_scaffolding.java" line="63" start="2520" end="2931" />
+  <fragment file="file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ObjectUtils_ESTest_scaffolding.java" line="65" start="2665" end="3076" />
+  <fragment file="file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/Range_ESTest_scaffolding.java" line="65" start="2653" end="3064" />
+  <fragment file="file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest_scaffolding.java" line="65" start="2665" end="3076" />
+  <fragment file="file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/Validate_ESTest_scaffolding.java" line="65" start="2659" end="3070" />
+  <fragment file="file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/math/Fraction_ESTest_scaffolding.java" line="53" start="2139" end="2550" />
+  <fragment file="file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/math/NumberUtils_ESTest_scaffolding.java" line="63" start="2532" end="2943" />
+  <fragment file="file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/text/StrBuilder_ESTest_scaffolding.java" line="65" start="2673" end="3084" />
+  <fragment file="file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/time/DateUtils_ESTest_scaffolding.java" line="63" start="2528" end="2939" />
+  <fragment file="file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/time/FastDateFormat_ESTest_scaffolding.java" line="65" start="2681" end="3092" />
+</duplicate>
+<duplicate cost="1" hash="0">
+  <fragment file="file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ClassUtils_ESTest_scaffolding.java" line="74" start="2990" end="3571" />
+  <fragment file="file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/text/StrBuilder_ESTest_scaffolding.java" line="76" start="3143" end="3724" />
+</duplicate>
+<duplicate cost="1" hash="0">
+  <fragment file="file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ObjectUtils_ESTest.java" line="499" start="17112" end="17353" />
+  <fragment file="file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ObjectUtils_ESTest.java" line="508" start="17572" end="17813" />
+</duplicate>
+<duplicate cost="1" hash="0">
+  <fragment file="file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/ObjectUtils_ESTest_scaffolding.java" line="32" start="1212" end="1929" />
+  <fragment file="file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/Range_ESTest_scaffolding.java" line="32" start="1200" end="1917" />
+  <fragment file="file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest_scaffolding.java" line="32" start="1212" end="1929" />
+  <fragment file="file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/Validate_ESTest_scaffolding.java" line="32" start="1206" end="1923" />
+  <fragment file="file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/text/StrBuilder_ESTest_scaffolding.java" line="32" start="1220" end="1937" />
+  <fragment file="file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/time/FastDateFormat_ESTest_scaffolding.java" line="32" start="1228" end="1945" />
+</duplicate>
+<duplicate cost="1" hash="0">
+  <fragment file="file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/Range_ESTest.java" line="30" start="1122" end="1436" />
+  <fragment file="file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/Range_ESTest.java" line="636" start="27722" end="28036" />
+</duplicate>
+<duplicate cost="1" hash="0">
+  <fragment file="file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/Range_ESTest.java" line="191" start="7887" end="8169" />
+  <fragment file="file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/Range_ESTest.java" line="258" start="11484" end="11766" />
+  <fragment file="file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/Range_ESTest.java" line="365" start="15822" end="16104" />
+  <fragment file="file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/Range_ESTest.java" line="760" start="32582" end="32864" />
+  <fragment file="file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/Range_ESTest.java" line="854" start="36515" end="36797" />
+</duplicate>
+<duplicate cost="1" hash="0">
+  <fragment file="file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/Range_ESTest.java" line="191" start="7887" end="8654" />
+  <fragment file="file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/Range_ESTest.java" line="854" start="36515" end="37282" />
+</duplicate>
+<duplicate cost="1" hash="0">
+  <fragment file="file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/Range_ESTest.java" line="217" start="9412" end="9694" />
+  <fragment file="file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/Range_ESTest.java" line="447" start="19395" end="19677" />
+  <fragment file="file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/Range_ESTest.java" line="608" start="26253" end="26535" />
+</duplicate>
+<duplicate cost="1" hash="0">
+  <fragment file="file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/Range_ESTest.java" line="258" start="11484" end="11986" />
+  <fragment file="file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/Range_ESTest.java" line="365" start="15822" end="16324" />
+</duplicate>
+<duplicate cost="1" hash="0">
+  <fragment file="file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/Range_ESTest.java" line="843" start="35951" end="36346" />
+  <fragment file="file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/Range_ESTest.java" line="941" start="47893" end="48288" />
+</duplicate>
+<duplicate cost="1" hash="0">
+  <fragment file="file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/Range_ESTest.java" line="845" start="36050" end="36346" />
+  <fragment file="file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/Range_ESTest.java" line="893" start="38463" end="38759" />
+  <fragment file="file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/Range_ESTest.java" line="943" start="47992" end="48288" />
+</duplicate>
+</root>

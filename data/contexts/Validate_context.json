@@ -1,0 +1,59 @@
+{
+  "class": "org.apache.commons.lang3.Validate",
+  "methods": [
+    {
+      "method": "notNull(T obj, String message, Object... values)",
+      "exception_type": "NullPointerException",
+      "line": 222,
+      "guard_condition": "obj == null",
+      "throw_statement": "throw new NullPointerException(String.format(message, values));",
+      "stack_trace": "Validate.notNull() -> checks obj == null -> throws NullPointerException",
+      "non_ebt_example": "Validate.notNull(\"hello\", \"message\") returns void (no exception)"
+    },
+    {
+      "method": "isTrue(boolean expression, String message, Object... values)",
+      "exception_type": "IllegalArgumentException",
+      "line": 155,
+      "guard_condition": "!expression",
+      "throw_statement": "throw new IllegalArgumentException(String.format(message, values));",
+      "stack_trace": "Validate.isTrue() -> checks expression == false -> throws IllegalArgumentException",
+      "non_ebt_example": "Validate.isTrue(1 > 0, \"message\") returns void (no exception)"
+    },
+    {
+      "method": "notEmpty(T[] array, String message, Object... values)",
+      "exception_type": "NullPointerException",
+      "line": 248,
+      "guard_condition": "array == null",
+      "throw_statement": "throw new NullPointerException(String.format(message, values));",
+      "stack_trace": "Validate.notEmpty() -> checks array == null -> throws NullPointerException",
+      "non_ebt_example": "Validate.notEmpty(new String[]{\"a\"}, \"message\") returns void (no exception)"
+    },
+    {
+      "method": "notEmpty(T[] array, String message, Object... values)",
+      "exception_type": "IllegalArgumentException",
+      "line": 251,
+      "guard_condition": "array.length == 0",
+      "throw_statement": "throw new IllegalArgumentException(String.format(message, values));",
+      "stack_trace": "Validate.notEmpty() -> checks array.length == 0 -> throws IllegalArgumentException",
+      "non_ebt_example": "Validate.notEmpty(new String[]{\"a\"}, \"message\") returns void (no exception)"
+    },
+    {
+      "method": "validState(boolean expression, String message, Object... values)",
+      "exception_type": "IllegalStateException",
+      "line": 826,
+      "guard_condition": "!expression",
+      "throw_statement": "throw new IllegalStateException(String.format(message, values));",
+      "stack_trace": "Validate.validState() -> checks expression == false -> throws IllegalStateException",
+      "non_ebt_example": "Validate.validState(true, \"message\") returns void (no exception)"
+    },
+    {
+      "method": "matchesPattern(CharSequence input, String pattern, String message, Object... values)",
+      "exception_type": "IllegalArgumentException",
+      "line": 875,
+      "guard_condition": "!Pattern.matches(pattern, input)",
+      "throw_statement": "throw new IllegalArgumentException(String.format(message, values));",
+      "stack_trace": "Validate.matchesPattern() -> checks input does not match pattern -> throws IllegalArgumentException",
+      "non_ebt_example": "Validate.matchesPattern(\"abc\", \".*\", \"message\") returns void (no exception)"
+    }
+  ]
+}

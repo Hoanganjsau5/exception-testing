@@ -1,0 +1,41 @@
+{
+  "class": "org.apache.commons.lang3.Range",
+  "methods": [
+    {
+      "method": "Range(T element1, T element2, Comparator<T> comp)",
+      "exception_type": "IllegalArgumentException, ClassCastException",
+      "line": 148,
+      "guard_condition": "if (element1 == null || element2 == null)",
+      "throw_statement": "throw new IllegalArgumentException(\"Elements in a range must not be null: element1=\" + element1 + \", element2=\" + element2);",
+      "stack_trace": "Range constructor -> checks element1/element2 null -> throws IllegalArgumentException",
+      "non_ebt_example": "Range.between(1, 10) returns Range[1..10]"
+    },
+    {
+      "method": "contains(T element)",
+      "exception_type": "NullPointerException",
+      "line": 290,
+      "guard_condition": "if (element == null)",
+      "throw_statement": "throw new NullPointerException(\"Element is null\");",
+      "stack_trace": "Range.contains() -> checks element == null -> throws NullPointerException",
+      "non_ebt_example": "Range.between(1, 10).contains(5) returns true"
+    },
+    {
+      "method": "overlapsWith(Range<T> other)",
+      "exception_type": "IllegalArgumentException",
+      "line": 383,
+      "guard_condition": "if (other == null || !this.overlapsWith(other))",
+      "throw_statement": "throw new IllegalArgumentException(\"Cannot compare ranges with different element types or comparators\");",
+      "stack_trace": "Range.overlapsWith() -> checks other null or not overlap -> throws IllegalArgumentException",
+      "non_ebt_example": "Range.between(1, 10).overlapsWith(Range.between(5, 15)) returns true"
+    },
+    {
+      "method": "isOverlappedBy(Range<T> other)",
+      "exception_type": "IllegalArgumentException",
+      "line": 378,
+      "guard_condition": "if (other == null)",
+      "throw_statement": "throw new IllegalArgumentException(\"Cannot compare ranges with different element types or comparators\");",
+      "stack_trace": "Range.isOverlappedBy() -> checks other null -> throws IllegalArgumentException",
+      "non_ebt_example": "Range.between(1, 10).isOverlappedBy(Range.between(5, 15)) returns true"
+    }
+  ]
+}

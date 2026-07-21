@@ -1,0 +1,301 @@
+<problems>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>4049</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test075()" />
+  <problem_class id="StringEqualsCharSequence" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">'String.equals()' called with 'CharSequence' argument</problem_class>
+  <description>&lt;code&gt;String.equals()&lt;/code&gt; called with 'CharSequence' argument #loc</description>
+  <highlighted_element>equals</highlighted_element>
+  <language>JAVA</language>
+  <offset>26</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>4054</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test075()" />
+  <problem_class id="StringEqualsCharSequence" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">'String.equals()' called with 'CharSequence' argument</problem_class>
+  <description>&lt;code&gt;String.equals()&lt;/code&gt; called with 'CharSequence' argument #loc</description>
+  <highlighted_element>equals</highlighted_element>
+  <language>JAVA</language>
+  <offset>25</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>4062</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test075()" />
+  <problem_class id="StringEqualsCharSequence" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">'String.equals()' called with 'CharSequence' argument</problem_class>
+  <description>&lt;code&gt;String.equals()&lt;/code&gt; called with 'CharSequence' argument #loc</description>
+  <highlighted_element>equals</highlighted_element>
+  <language>JAVA</language>
+  <offset>25</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>7185</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test134()" />
+  <problem_class id="StringEqualsCharSequence" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">'String.equals()' called with 'CharSequence' argument</problem_class>
+  <description>&lt;code&gt;String.equals()&lt;/code&gt; called with 'CharSequence' argument #loc</description>
+  <highlighted_element>equals</highlighted_element>
+  <language>JAVA</language>
+  <offset>26</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>7205</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test134()" />
+  <problem_class id="StringEqualsCharSequence" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">'String.equals()' called with 'CharSequence' argument</problem_class>
+  <description>&lt;code&gt;String.equals()&lt;/code&gt; called with 'CharSequence' argument #loc</description>
+  <highlighted_element>equals</highlighted_element>
+  <language>JAVA</language>
+  <offset>26</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>7207</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test134()" />
+  <problem_class id="StringEqualsCharSequence" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">'String.equals()' called with 'CharSequence' argument</problem_class>
+  <description>&lt;code&gt;String.equals()&lt;/code&gt; called with 'CharSequence' argument #loc</description>
+  <highlighted_element>equals</highlighted_element>
+  <language>JAVA</language>
+  <offset>25</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>9177</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test170()" />
+  <problem_class id="StringEqualsCharSequence" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">'String.equals()' called with 'CharSequence' argument</problem_class>
+  <description>&lt;code&gt;String.equals()&lt;/code&gt; called with 'CharSequence' argument #loc</description>
+  <highlighted_element>equals</highlighted_element>
+  <language>JAVA</language>
+  <offset>26</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>10410</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test191()" />
+  <problem_class id="StringEqualsCharSequence" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">'String.equals()' called with 'CharSequence' argument</problem_class>
+  <description>&lt;code&gt;String.equals()&lt;/code&gt; called with 'CharSequence' argument #loc</description>
+  <highlighted_element>equals</highlighted_element>
+  <language>JAVA</language>
+  <offset>26</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>15503</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test291()" />
+  <problem_class id="StringEqualsCharSequence" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">'String.equals()' called with 'CharSequence' argument</problem_class>
+  <description>&lt;code&gt;String.equals()&lt;/code&gt; called with 'CharSequence' argument #loc</description>
+  <highlighted_element>equals</highlighted_element>
+  <language>JAVA</language>
+  <offset>26</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>19390</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test370()" />
+  <problem_class id="StringEqualsCharSequence" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">'String.equals()' called with 'CharSequence' argument</problem_class>
+  <description>&lt;code&gt;String.equals()&lt;/code&gt; called with 'CharSequence' argument #loc</description>
+  <highlighted_element>equals</highlighted_element>
+  <language>JAVA</language>
+  <offset>26</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>19407</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test370()" />
+  <problem_class id="StringEqualsCharSequence" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">'String.equals()' called with 'CharSequence' argument</problem_class>
+  <description>&lt;code&gt;String.equals()&lt;/code&gt; called with 'CharSequence' argument #loc</description>
+  <highlighted_element>equals</highlighted_element>
+  <language>JAVA</language>
+  <offset>26</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>19417</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test370()" />
+  <problem_class id="StringEqualsCharSequence" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">'String.equals()' called with 'CharSequence' argument</problem_class>
+  <description>&lt;code&gt;String.equals()&lt;/code&gt; called with 'CharSequence' argument #loc</description>
+  <highlighted_element>equals</highlighted_element>
+  <language>JAVA</language>
+  <offset>26</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>19426</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test370()" />
+  <problem_class id="StringEqualsCharSequence" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">'String.equals()' called with 'CharSequence' argument</problem_class>
+  <description>&lt;code&gt;String.equals()&lt;/code&gt; called with 'CharSequence' argument #loc</description>
+  <highlighted_element>equals</highlighted_element>
+  <language>JAVA</language>
+  <offset>26</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>21603</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test421()" />
+  <problem_class id="StringEqualsCharSequence" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">'String.equals()' called with 'CharSequence' argument</problem_class>
+  <description>&lt;code&gt;String.equals()&lt;/code&gt; called with 'CharSequence' argument #loc</description>
+  <highlighted_element>equals</highlighted_element>
+  <language>JAVA</language>
+  <offset>26</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>21608</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test421()" />
+  <problem_class id="StringEqualsCharSequence" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">'String.equals()' called with 'CharSequence' argument</problem_class>
+  <description>&lt;code&gt;String.equals()&lt;/code&gt; called with 'CharSequence' argument #loc</description>
+  <highlighted_element>equals</highlighted_element>
+  <language>JAVA</language>
+  <offset>26</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>21618</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test421()" />
+  <problem_class id="StringEqualsCharSequence" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">'String.equals()' called with 'CharSequence' argument</problem_class>
+  <description>&lt;code&gt;String.equals()&lt;/code&gt; called with 'CharSequence' argument #loc</description>
+  <highlighted_element>equals</highlighted_element>
+  <language>JAVA</language>
+  <offset>25</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>28839</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test593()" />
+  <problem_class id="StringEqualsCharSequence" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">'String.equals()' called with 'CharSequence' argument</problem_class>
+  <description>&lt;code&gt;String.equals()&lt;/code&gt; called with 'CharSequence' argument #loc</description>
+  <highlighted_element>equals</highlighted_element>
+  <language>JAVA</language>
+  <offset>26</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>28846</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test593()" />
+  <problem_class id="StringEqualsCharSequence" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">'String.equals()' called with 'CharSequence' argument</problem_class>
+  <description>&lt;code&gt;String.equals()&lt;/code&gt; called with 'CharSequence' argument #loc</description>
+  <highlighted_element>equals</highlighted_element>
+  <language>JAVA</language>
+  <offset>26</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>28853</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test593()" />
+  <problem_class id="StringEqualsCharSequence" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">'String.equals()' called with 'CharSequence' argument</problem_class>
+  <description>&lt;code&gt;String.equals()&lt;/code&gt; called with 'CharSequence' argument #loc</description>
+  <highlighted_element>equals</highlighted_element>
+  <language>JAVA</language>
+  <offset>26</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>35983</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test815()" />
+  <problem_class id="StringEqualsCharSequence" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">'String.equals()' called with 'CharSequence' argument</problem_class>
+  <description>&lt;code&gt;String.equals()&lt;/code&gt; called with 'CharSequence' argument #loc</description>
+  <highlighted_element>equals</highlighted_element>
+  <language>JAVA</language>
+  <offset>26</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>35991</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test815()" />
+  <problem_class id="StringEqualsCharSequence" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">'String.equals()' called with 'CharSequence' argument</problem_class>
+  <description>&lt;code&gt;String.equals()&lt;/code&gt; called with 'CharSequence' argument #loc</description>
+  <highlighted_element>equals</highlighted_element>
+  <language>JAVA</language>
+  <offset>26</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>35998</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test815()" />
+  <problem_class id="StringEqualsCharSequence" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">'String.equals()' called with 'CharSequence' argument</problem_class>
+  <description>&lt;code&gt;String.equals()&lt;/code&gt; called with 'CharSequence' argument #loc</description>
+  <highlighted_element>equals</highlighted_element>
+  <language>JAVA</language>
+  <offset>26</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/StringUtils_ESTest.java</file>
+  <line>36002</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.StringUtils_ESTest void test815()" />
+  <problem_class id="StringEqualsCharSequence" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">'String.equals()' called with 'CharSequence' argument</problem_class>
+  <description>&lt;code&gt;String.equals()&lt;/code&gt; called with 'CharSequence' argument #loc</description>
+  <highlighted_element>equals</highlighted_element>
+  <language>JAVA</language>
+  <offset>26</offset>
+  <length>6</length>
+</problem>
+</problems>

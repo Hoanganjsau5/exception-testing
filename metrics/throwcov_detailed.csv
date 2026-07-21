@@ -1,0 +1,37 @@
+Class,Method,Exception Type,Guard Condition,EvoSuite,DeepSeek Basic,DeepSeek Contextual
+org.apache.commons.lang3.time.FastDateFormat,getInstance(String pattern),IllegalArgumentException,if (pattern is invalid or null),Yes,Yes,Yes
+org.apache.commons.lang3.time.FastDateFormat,"getInstance(String pattern, TimeZone timeZone, Locale locale)",NullPointerException,if (pattern == null || timeZone == null || locale == null),Yes,No,Yes
+org.apache.commons.lang3.time.FastDateFormat,parse(String source),ParseException,if (source cannot be parsed),Yes,Yes,Yes
+org.apache.commons.lang3.ClassUtils,"getClass(ClassLoader classLoader, String className, boolean initialize)",ClassNotFoundException,className == null,Yes,Yes,Yes
+org.apache.commons.lang3.ClassUtils,getClass(String className),ClassNotFoundException,class not found,Yes,Yes,Yes
+org.apache.commons.lang3.ClassUtils,"getPublicMethod(Class<?> cls, String methodName, Class<?>... parameterTypes)",NullPointerException,cls == null,Yes,No,No
+org.apache.commons.lang3.time.DateUtils,"isSameDay(Date date1, Date date2)",IllegalArgumentException,date1 == null || date2 == null,Yes,Yes,Yes
+org.apache.commons.lang3.time.DateUtils,"parseDate(String str, String... parsePatterns)",ParseException,no pattern matches,Yes,Yes,Yes
+org.apache.commons.lang3.time.DateUtils,"addYears(Date date, int amount)",IllegalArgumentException,date == null,Yes,Yes,Yes
+org.apache.commons.lang3.math.Fraction,"Fraction(int numerator, int denominator)",ArithmeticException,denominator == 0,Yes,Yes,Yes
+org.apache.commons.lang3.math.Fraction,invert(),ArithmeticException,fraction represents zero,Yes,Yes,Yes
+org.apache.commons.lang3.math.Fraction,multiplyBy(Fraction fraction),IllegalArgumentException,fraction == null,Yes,No,No
+org.apache.commons.lang3.text.StrBuilder,setLength(int length),StringIndexOutOfBoundsException,length < 0,Yes,Yes,Yes
+org.apache.commons.lang3.text.StrBuilder,charAt(int index),StringIndexOutOfBoundsException,index < 0 || index >= size,Yes,Yes,Yes
+org.apache.commons.lang3.text.StrBuilder,"delete(int start, int end)",StringIndexOutOfBoundsException,start < 0 || start > size,Yes,Yes,Yes
+org.apache.commons.lang3.math.NumberUtils,createNumber(String str),NumberFormatException,str == null || str.isEmpty(),Yes,Yes,Yes
+org.apache.commons.lang3.math.NumberUtils,min(int[] array),IllegalArgumentException,array == null,Yes,Yes,Yes
+org.apache.commons.lang3.math.NumberUtils,min(int[] array),IllegalArgumentException,array.length == 0,Yes,Yes,Yes
+org.apache.commons.lang3.Validate,"notNull(T obj, String message, Object... values)",NullPointerException,obj == null,Yes,Yes,Yes
+org.apache.commons.lang3.Validate,"isTrue(boolean expression, String message, Object... values)",IllegalArgumentException,!expression,Yes,Yes,Yes
+org.apache.commons.lang3.Validate,"notEmpty(T[] array, String message, Object... values)",NullPointerException,array == null,Yes,Yes,Yes
+org.apache.commons.lang3.Validate,"notEmpty(T[] array, String message, Object... values)",IllegalArgumentException,array.length == 0,Yes,Yes,Yes
+org.apache.commons.lang3.Validate,"validState(boolean expression, String message, Object... values)",IllegalStateException,!expression,Yes,No,No
+org.apache.commons.lang3.Validate,"matchesPattern(CharSequence input, String pattern, String message, Object... values)",IllegalArgumentException,"!Pattern.matches(pattern, input)",Yes,Yes,Yes
+org.apache.commons.lang3.ObjectUtils,"identityToString(Appendable appendable, Object object)",NullPointerException,object == null,Yes,Yes,Yes
+org.apache.commons.lang3.ObjectUtils,CONST_BYTE(int v),IllegalArgumentException,v < -128 || v > 127,Yes,No,Yes
+org.apache.commons.lang3.ObjectUtils,CONST_SHORT(int v),IllegalArgumentException,v < -32768 || v > 32767,Yes,No,Yes
+org.apache.commons.lang3.StringUtils,"abbreviate(String str, int maxWidth)",IllegalArgumentException,if (maxWidth < 4),Yes,Yes,Yes
+org.apache.commons.lang3.StringUtils,"abbreviate(String str, int offset, int maxWidth)",IllegalArgumentException,if (maxWidth < 7),Yes,Yes,Yes
+org.apache.commons.lang3.StringUtils,"replaceEach(String text, String[] searchList, String[] replacementList)",IllegalArgumentException,if (searchList.length != replacementList.length),Yes,Yes,Yes
+org.apache.commons.lang3.StringUtils,"replaceEachRepeatedly(String text, String[] searchList, String[] replacementList)",IllegalStateException,if (infinite loop detected),Yes,No,No
+org.apache.commons.lang3.StringUtils,"toString(byte[] bytes, String charsetName)",UnsupportedEncodingException,if (charsetName is not supported),Yes,No,No
+org.apache.commons.lang3.Range,"Range(T element1, T element2, Comparator<T> comp)",IllegalArgumentException,if (element1 == null || element2 == null),Yes,No,Yes
+org.apache.commons.lang3.Range,contains(T element),NullPointerException,if (element == null),Yes,Yes,Yes
+org.apache.commons.lang3.Range,overlapsWith(Range<T> other),IllegalArgumentException,if (other == null || !this.overlapsWith(other)),Yes,No,Yes
+org.apache.commons.lang3.Range,isOverlappedBy(Range<T> other),IllegalArgumentException,if (other == null),Yes,No,Yes

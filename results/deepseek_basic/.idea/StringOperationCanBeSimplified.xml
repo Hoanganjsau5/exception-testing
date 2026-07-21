@@ -1,0 +1,28 @@
+<problems>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/time/FastDateFormat_ESTest.java</file>
+  <line>340</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3.time</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.time.FastDateFormat_ESTest void test029()" />
+  <problem_class id="StringOperationCanBeSimplified" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Redundant 'String' operation</problem_class>
+  <description>Unnecessary empty string argument</description>
+  <highlighted_element>&quot;&quot;</highlighted_element>
+  <language>JAVA</language>
+  <offset>52</offset>
+  <length>2</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/results/evosuite/org/apache/commons/lang3/time/FastDateFormat_ESTest.java</file>
+  <line>367</line>
+  <module>exception-testing</module>
+  <package>org.apache.commons.lang3.time</package>
+  <entry_point TYPE="method" FQNAME="org.apache.commons.lang3.time.FastDateFormat_ESTest void test030()" />
+  <problem_class id="StringOperationCanBeSimplified" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Redundant 'String' operation</problem_class>
+  <description>Unnecessary empty string argument</description>
+  <highlighted_element>&quot;&quot;</highlighted_element>
+  <language>JAVA</language>
+  <offset>52</offset>
+  <length>2</length>
+</problem>
+</problems>
