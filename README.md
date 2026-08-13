@@ -40,6 +40,7 @@ July 2026
 
 ```text
 exception-testing/
+├── SWT301_SE1907_GROUP_06_RBL.pdf
 │
 ├── data/
 │   ├── selected_classes.txt
@@ -73,9 +74,25 @@ exception-testing/
 ```
 
 ---
+# Research Report
 
+The full research report is available as:
+📄 SWT301_SE1907_GROUP_06_RBL.pdf
+
+## Contents of the report
+
+| Section | Description |
+| :--- | :--- |
+| 1. Introduction | Background, Problem Statement, Research Aim & Objectives |
+| 2. Literature Review | Existing research on SBST, LLM-based testing, and research gaps |
+| 3. Research Scope | Research Questions and Scope of the Study |
+| 4. Approach & Method | Experimental design, data preparation, tools, prompt design, execution |
+| 5. Results | Runnable%, ThrowCov%, Statistical Analysis, Test Smells |
+| 6. Discussion | Answers to Research Questions, Why Contextual Prompts Help |
+| 7. Limitations | Threats to Validity |
+| 8. Conclusions | Key findings, Recommendations, Future Work |
+| Appendices | Prompt templates, detailed results, replication package. |
 # Experimental Design
-
 ## Dataset
 
 - Benchmark: **Defects4J v2.0.0**
